@@ -1,0 +1,153 @@
+{
+  "source_id": "pay_rebundling|Aetna|payment",
+  "sha256": "98656c634eb99aa1bd80e9261345da3e198f3e19c2b426b8607d73172a0a13e0",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": null,
+      "status": "needs_review",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "bundling_rule": {
+      "value": "Services that are part of, incidental to or inclusive of the primary procedure are rebundled to the primary code.",
+      "status": "stated",
+      "quote": "We rebundle claims to the primary procedure codes for those services considered part of, incidental to, or inclusive of the primary procedure.",
+      "location": "page 27",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "bypass_modifiers": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "edit_sources": {
+      "value": "Commercial claim-editing software based on Medicare and/or other industry standards",
+      "status": "stated",
+      "quote": "This logic is based on Medicare and/or other industry standards.",
+      "location": "page 27",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "edit_update_frequency": {
+      "value": "as_published",
+      "status": "stated",
+      "quote": "As changes to coding are published by nationally recognized coding entities, we will update our internal systems",
+      "location": "page 27",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "modifier_25_rule": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "lab_modifier_76_payable": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "informational_modifier_rule": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "payment_effect": {
+      "value": "Adjusts duplicate, mutually exclusive, gender-mismatched and age-mismatched procedures; itemized-bill reviews look for unbundled charges.",
+      "status": "stated",
+      "quote": "Gender and procedure mismatches",
+      "location": "page 27",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "documentation_required": {
+      "value": "Itemized bills are compared with payment policies and Clinical Policy Bulletins.",
+      "status": "stated",
+      "quote": "redundant/unbundled charges",
+      "location": "page 36",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "overpayment_notice_months": {
+      "value": 24,
+      "status": "stated",
+      "quote": "Aetna will notify the provider of overpayment typically within 24 months of the original payment",
+      "location": "page 28",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": []
+}

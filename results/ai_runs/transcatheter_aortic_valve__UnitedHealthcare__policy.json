@@ -1,0 +1,160 @@
+{
+  "source_id": "transcatheter_aortic_valve|UnitedHealthcare|policy",
+  "sha256": "ae465419ebd3d83ba2079f858b1a36cbe288198a42df0c5a1aa42dcc20ab950f",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "commercial",
+      "status": "stated",
+      "quote": "This Medical Policy applies to UnitedHealthcare Commercial benefit plans.",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "2026T0557FF",
+      "status": "stated",
+      "quote": "Policy Number: 2026T0557FF",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "2026-07-01",
+      "status": "stated",
+      "quote": "Effective Date: July 1, 2026",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "symptoms_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "Individual is symptomatic [New York Heart Association (NYHA) class II or greater] and symptoms are due to aortic",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "min_ejection_fraction_pct": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "heart_team_evaluation_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "An interventional cardiologist and an experienced cardiothoracic surgeon have determined that the procedure is",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "in_person_operator_evaluation_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "facility_volume_requirement": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "Volume requirements consistent with the Centers for Medicare and Medicaid Services",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "tavr_symptomatic_severe_aortic_stenosis",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Transcatheter aortic heart valve replacement is proven and medically necessary when performed according to",
+        "location": "page 1",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "tavr_valve_in_valve_aortic",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Transcatheter valve-in-valve replacement within a failed bioprosthetic aortic valve is proven and medically",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "tavr_cerebral_embolic_protection",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Cerebral protection devices (e.g., SENTINEL",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

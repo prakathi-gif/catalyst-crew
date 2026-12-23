@@ -1,0 +1,151 @@
+{
+  "source_id": "cochlear_implants|UnitedHealthcare|policy",
+  "sha256": "8b8efe16c9c5913bc71f529fcaf443bf455ca0b3f48a37a9b0cac5dfac557ff2",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "commercial",
+      "status": "stated",
+      "quote": "This Medical Policy applies to all UnitedHealthcare Commercial benefit plans.",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "2026T0070II",
+      "status": "stated",
+      "quote": "Policy Number: 2026T0070II",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "2026-06-01",
+      "status": "stated",
+      "quote": "Effective Date: June 1, 2026",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": "InterQual",
+      "status": "stated",
+      "quote": "For medical necessity clinical coverage criteria, refer to the InterQual",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "min_pta_db_adult": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "sentence_score_max_pct": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "hearing_aid_trial": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "pediatric_min_age_months": {
+      "value": 6,
+      "status": "stated",
+      "quote": "Sensorineural Hearing Loss in children ages 6 months or older",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "cochlear_bilateral_hearing_loss",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Non-hybrid cochlear implantation is proven and medically necessary under certain circumstances for bilateral",
+        "location": "page 1",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "cochlear_single_sided_or_asymmetric",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "for single sided or asymmetric Sensorineural Hearing Loss in adults ages 18 and older",
+        "location": "page 1",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "cochlear_hybrid_implant",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Hybrid cochlear implantation is proven and medically necessary under certain circumstances for Sensorineural",
+        "location": "page 1",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

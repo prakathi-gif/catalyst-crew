@@ -1,0 +1,281 @@
+{
+  "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+  "sha256": "896f8a1c14bba1f06b37673aff90a595e8de45ae75f596992c2609e231c1816e",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "commercial",
+      "status": "stated",
+      "quote": "This Medical Policy applies to UnitedHealthcare Commercial benefit plans.",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "2026T0362SS",
+      "status": "stated",
+      "quote": "Policy Number: 2026T0362SS",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "2026-12-01",
+      "status": "stated",
+      "quote": "Effective Date: December 1, 2026",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_min_age": {
+      "value": 18,
+      "status": "stated",
+      "quote": "In adults aged 18 years or older, bariatric surgery using one of the procedures identified above",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_bmi_alone": {
+      "value": 40,
+      "status": "stated",
+      "quote": "Body Mass Index (BMI) of ≥ 40 kg/m2",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_bmi_with_comorbidity": {
+      "value": 35,
+      "status": "stated",
+      "quote": "BMI of ≥ 35 to 39.9 kg/m2",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adolescent_coverage": {
+      "value": "covered",
+      "status": "stated",
+      "quote": "In adolescents aged 12 to 17 years, the bariatric surgical procedures identified above are proven and medically necessary",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "weight_loss_program_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_failed_weight_loss_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "sleeve_gastrectomy",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Sleeve gastrectomy (vertical sleeve gastrectomy)",
+        "location": "page 1",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "gastric_bypass_rygb",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Gastric bypass (includes robotic-assisted gastric bypass)",
+        "location": "page 1",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "bpd_ds",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Biliopancreatic diversion/biliopancreatic diversion with duodenal switch",
+        "location": "page 1",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "adjustable_gastric_band",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Adjustable gastric banding (using open or laparoscopic approaches) for individuals ≥ 18 years of age",
+        "location": "page 1",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "sadi_s",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Single-anastomosis duodenal switch (also known as duodenal switch with single anastomosis",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "one_anastomosis_gastric_bypass",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Mini-gastric bypass/laparoscopic mini-gastric bypass/one-anastomosis gastric bypass",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "endoscopic_sleeve_gastroplasty",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Endoscopic sleeve gastroplasty (includes OverStitch)",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "intragastric_balloon",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Intragastric balloon",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "transoral_outlet_reduction",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Transoral outlet reduction (TORe)",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "gastric_electrical_stimulation",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Gastric electrical stimulation with an implantable gastric stimulator",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "vagus_nerve_blocking",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Vagus nerve blocking (VBLOC",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

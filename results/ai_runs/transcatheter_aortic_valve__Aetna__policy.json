@@ -1,0 +1,188 @@
+{
+  "source_id": "transcatheter_aortic_valve|Aetna|policy",
+  "sha256": "e55c9562c229448bf11ce8e482d6a508665f9ab721e5fb7428933c4e27d08e59",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "0826",
+      "status": "stated",
+      "quote": "Number: 0826",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "2012-01-13",
+      "status": "stated",
+      "quote": "Effective: 01/13/2012",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": "2026-10-28",
+      "status": "stated",
+      "quote": "Last Review 10/28/2026",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": "2027-09-23",
+      "status": "stated",
+      "quote": "Next Review: 09/23/2027",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "symptoms_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "for persons with severe symptomatic calcified native aortic valve stenosis",
+      "location": "Medical Necessity > Transcatheter aortic valve implantation (TAVI)",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "min_ejection_fraction_pct": {
+      "value": 20,
+      "status": "stated",
+      "quote": "with an ejection fraction greater than 20%",
+      "location": "Medical Necessity > Transcatheter aortic valve implantation (TAVI)",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "heart_team_evaluation_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "in_person_operator_evaluation_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "facility_volume_requirement": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "tavr_symptomatic_severe_aortic_stenosis",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "for persons with severe symptomatic calcified native aortic valve stenosis without severe aortic insufficiency",
+        "location": "Medical Necessity > Transcatheter aortic valve implantation (TAVI)",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "tavr_valve_in_valve_aortic",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "for valve-in-valve replacement for persons with a degenerated bioprosthetic aortic valve",
+        "location": "Medical Necessity > Transcatheter aortic valve implantation (TAVI)",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "tavr_bicuspid_aortic_stenosis",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "and for all other indications (e.g., bicuspid aortic stenosis, native aortic valve regurgitation, and porcelain aorta)",
+        "location": "Experimental, Investigational, or Unproven",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "tavr_native_aortic_regurgitation",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "and for all other indications (e.g., bicuspid aortic stenosis, native aortic valve regurgitation, and porcelain aorta)",
+        "location": "Experimental, Investigational, or Unproven",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "tavr_cerebral_embolic_protection",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Use of embolic protection devices during TAVI;",
+        "location": "Experimental, Investigational, or Unproven",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

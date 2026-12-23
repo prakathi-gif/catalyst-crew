@@ -1,0 +1,165 @@
+{
+  "source_id": "pay_telehealth|Medicare|baseline",
+  "sha256": "bb078a1c37544826eb1284f53035efed5171d2b75e175f9d40834ca95c169387",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "medicare_ffs",
+      "status": "stated",
+      "quote": "Medicare Part B pays for covered telehealth services included on the telehealth list",
+      "location": "410.78",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "42 CFR 410.78",
+      "status": "stated",
+      "quote": "42 CFR 410.78",
+      "location": "Title 42",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "telehealth_modifiers": {
+      "value": [
+        "93",
+        "FQ"
+      ],
+      "status": "stated",
+      "quote": "The following modifiers must be appended to a claim for telehealth services furnished using two-way, real-time audio-only communication technology",
+      "location": "410.78",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "telehealth_modifier_required": {
+      "value": "only_for_audio_only",
+      "status": "stated",
+      "quote": "The following modifiers must be appended to a claim for telehealth services furnished using two-way, real-time audio-only communication technology",
+      "location": "410.78",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "place_of_service_codes": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "audio_only_payable": {
+      "value": "conditional",
+      "status": "stated",
+      "quote": "Interactive telecommunications system may also include two-way, real-time audio-only communication technology for any telehealth service furnished to a patient in their home",
+      "location": "410.78",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "asynchronous_payable": {
+      "value": "demo_only",
+      "status": "stated",
+      "quote": "For Federal telemedicine demonstration programs conducted in Alaska or Hawaii only, Medicare payment is permitted for telehealth when asynchronous store and forward technologies",
+      "location": "410.78",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "home_as_originating_site": {
+      "value": "limited",
+      "status": "stated",
+      "quote": "The home of an individual (only for purposes of treatment of a substance use disorder or a co-occurring mental health disorder",
+      "location": "410.78",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "mental_health_in_person_visit_required": {
+      "value": "yes_within_6_months",
+      "status": "stated",
+      "quote": "within 6 months prior to the initial telehealth service and within 6 months of any subsequent telehealth service.",
+      "location": "410.78",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "payment_effect": {
+      "value": "Home mental-health telehealth is not paid unless there was an in-person visit within the prior 6 months.",
+      "status": "stated",
+      "quote": "Payment will not be made for a telehealth service furnished under this paragraph unless the physician or practitioner has furnished an item or service in person",
+      "location": "410.78",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "documentation_required": {
+      "value": "If the annual in-person visit is skipped, the reason must be documented in the medical record.",
+      "status": "stated",
+      "quote": "the practitioner documents the reason(s) for this decision in the patient's medical record",
+      "location": "410.78",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "originating_site_fee_payable": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": []
+}

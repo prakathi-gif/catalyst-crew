@@ -1,0 +1,200 @@
+{
+ "generated": "2026-12-23T22:22:37",
+ "today": "2026-12-23",
+ "n_records": 42,
+ "n_findings": 86,
+ "n_conflicts": 27,
+ "n_gaps": 57,
+ "n_stale": 2,
+ "citation_totals": {
+  "accepted": 395,
+  "not_stated": 339,
+  "corrected": 1,
+  "no_quote": 22
+ },
+ "citation_per_source": {
+  "bariatric_surgery|Aetna|policy": {
+   "accepted": 29,
+   "not_stated": 6,
+   "corrected": 1
+  },
+  "bariatric_surgery|Cigna|policy": {
+   "accepted": 31,
+   "not_stated": 8
+  },
+  "bariatric_surgery|Medicare|baseline": {
+   "accepted": 14,
+   "not_stated": 13,
+   "no_quote": 1
+  },
+  "bariatric_surgery|Medicare|previous": {
+   "no_quote": 2,
+   "accepted": 1,
+   "not_stated": 6
+  },
+  "bariatric_surgery|UnitedHealthcare|policy": {
+   "accepted": 26,
+   "not_stated": 11
+  },
+  "breast_reduction|Aetna|policy": {
+   "accepted": 6,
+   "not_stated": 3
+  },
+  "breast_reduction|Cigna|future": {
+   "accepted": 5,
+   "not_stated": 4
+  },
+  "breast_reduction|Cigna|policy": {
+   "accepted": 5,
+   "not_stated": 4
+  },
+  "breast_reduction|UnitedHealthcare|policy": {
+   "accepted": 6,
+   "not_stated": 3
+  },
+  "cochlear_implants|Aetna|policy": {
+   "accepted": 14,
+   "not_stated": 9
+  },
+  "cochlear_implants|Cigna|policy": {
+   "accepted": 15,
+   "not_stated": 9
+  },
+  "cochlear_implants|Medicare|baseline": {
+   "no_quote": 2,
+   "accepted": 5,
+   "not_stated": 11
+  },
+  "cochlear_implants|Medicare|previous": {
+   "no_quote": 2,
+   "accepted": 1,
+   "not_stated": 6
+  },
+  "cochlear_implants|UnitedHealthcare|policy": {
+   "accepted": 13,
+   "not_stated": 10
+  },
+  "epidural_steroid_injections|Aetna|policy": {
+   "accepted": 5,
+   "not_stated": 4
+  },
+  "epidural_steroid_injections|Aetna|policy_transforaminal": {
+   "accepted": 4,
+   "not_stated": 5
+  },
+  "epidural_steroid_injections|Cigna|policy": {
+   "not_stated": 8,
+   "accepted": 1
+  },
+  "epidural_steroid_injections|UnitedHealthcare|policy": {
+   "accepted": 5,
+   "not_stated": 4
+  },
+  "hyperbaric_oxygen|Aetna|policy": {
+   "accepted": 18,
+   "not_stated": 8
+  },
+  "hyperbaric_oxygen|Cigna|policy": {
+   "accepted": 17,
+   "not_stated": 9
+  },
+  "hyperbaric_oxygen|Medicare|baseline": {
+   "no_quote": 2,
+   "accepted": 11,
+   "not_stated": 10
+  },
+  "hyperbaric_oxygen|Medicare|previous": {
+   "no_quote": 3,
+   "not_stated": 6
+  },
+  "hyperbaric_oxygen|UnitedHealthcare|policy": {
+   "accepted": 16,
+   "not_stated": 11
+  },
+  "negative_pressure_wound_therapy|Aetna|policy": {
+   "accepted": 4,
+   "not_stated": 5
+  },
+  "negative_pressure_wound_therapy|Cigna|policy": {
+   "accepted": 5,
+   "not_stated": 4
+  },
+  "negative_pressure_wound_therapy|UnitedHealthcare|policy": {
+   "accepted": 4,
+   "not_stated": 5
+  },
+  "pay_rebundling|Aetna|payment": {
+   "not_stated": 15,
+   "accepted": 9,
+   "no_quote": 1
+  },
+  "pay_rebundling|UnitedHealthcare|payment": {
+   "accepted": 13,
+   "not_stated": 13
+  },
+  "pay_telehealth|Aetna|payment": {
+   "not_stated": 14,
+   "accepted": 15
+  },
+  "pay_telehealth|Medicare|baseline": {
+   "not_stated": 17,
+   "no_quote": 1,
+   "accepted": 10
+  },
+  "pay_telehealth|Medicare|baseline_fee": {
+   "not_stated": 13,
+   "no_quote": 1,
+   "accepted": 4
+  },
+  "pay_telehealth|UnitedHealthcare|payment": {
+   "accepted": 16,
+   "not_stated": 13
+  },
+  "transcatheter_aortic_valve|Aetna|policy": {
+   "accepted": 15,
+   "not_stated": 11
+  },
+  "transcatheter_aortic_valve|Cigna|policy": {
+   "accepted": 14,
+   "not_stated": 9
+  },
+  "transcatheter_aortic_valve|Medicare|baseline": {
+   "no_quote": 2,
+   "accepted": 8,
+   "not_stated": 9
+  },
+  "transcatheter_aortic_valve|Medicare|previous": {
+   "accepted": 1,
+   "no_quote": 2,
+   "not_stated": 6
+  },
+  "transcatheter_aortic_valve|UnitedHealthcare|policy": {
+   "accepted": 13,
+   "not_stated": 11
+  },
+  "vagus_nerve_stimulation|Aetna|policy": {
+   "accepted": 4,
+   "not_stated": 5
+  },
+  "vagus_nerve_stimulation|Cigna|policy": {
+   "accepted": 5,
+   "not_stated": 4
+  },
+  "vagus_nerve_stimulation|Medicare|baseline": {
+   "accepted": 2,
+   "not_stated": 6,
+   "no_quote": 1
+  },
+  "vagus_nerve_stimulation|Medicare|previous": {
+   "no_quote": 2,
+   "accepted": 1,
+   "not_stated": 6
+  },
+  "vagus_nerve_stimulation|UnitedHealthcare|policy": {
+   "accepted": 4,
+   "not_stated": 5
+  }
+ },
+ "icd10_list": "fy2027",
+ "provider": "cached"
+}

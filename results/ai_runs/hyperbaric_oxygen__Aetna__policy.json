@@ -1,0 +1,203 @@
+{
+  "source_id": "hyperbaric_oxygen|Aetna|policy",
+  "sha256": "dadee0734d48f4b5e01546c1ca0509d5fa6a1c82ef94a72a67442760d5226d3a",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "0172",
+      "status": "stated",
+      "quote": "Number: 0172",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "1997-08-27",
+      "status": "stated",
+      "quote": "Effective: 08/27/1997",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": "2026-04-21",
+      "status": "stated",
+      "quote": "Last Review 04/21/2026",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": "2027-02-11",
+      "status": "stated",
+      "quote": "Next Review: 02/11/2027",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "diabetic_wound_max_sessions": {
+      "value": 60,
+      "status": "stated",
+      "quote": "no more than 60 sessions are usually considered medically necessary",
+      "location": "Medical Necessity",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "hearing_loss_start_window": {
+      "value": "3_months",
+      "status": "stated",
+      "quote": "HBOT is initiated within 3 months after onset (up to 20 sessions)",
+      "location": "Medical Necessity",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "hbot_thermal_burns",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Acute thermal burns (twice daily for up to 30 sessions)",
+        "location": "Medical Necessity",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_sudden_hearing_loss",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Idiopathic sudden sensorineural hearing loss (SSHL) - SSHL greater than 30 dB",
+        "location": "Medical Necessity",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_central_retinal_artery_occlusion",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Central retinal artery occlusion (CRAO), acute treatment",
+        "location": "Medical Necessity",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_intracranial_abscess",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Intracranial abscess (includes cerebral abscess, subdural empyema, and epidural empyema)",
+        "location": "Medical Necessity",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_avascular_necrosis",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Avascular necrosis - Treatment schemes vary according to disease stage",
+        "location": "Medical Necessity",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_severe_anemia",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Severe blood loss anemia only when there is overwhelming blood loss and transfusion is impossible",
+        "location": "Medical Necessity",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_diabetic_lower_extremity_wounds",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Diabetic lower extremity wounds, selected individuals;",
+        "location": "Medical Necessity",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_actinomycosis",
+      "population": "all",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Actinomycosis and other mycoses",
+        "location": "Experimental, Investigational, or Unproven",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

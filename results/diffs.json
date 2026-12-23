@@ -1,0 +1,500 @@
+[
+ {
+  "meta": {
+   "old": {
+    "source_id": "breast_reduction|Cigna|policy",
+    "sha256": "1623bd10a4e47505dfc5d501436ad2a9ae08fcba368e7a1794657cabef946bd1",
+    "policy_number": "0152",
+    "effective_date": "2026-11-15",
+    "last_review_date": null,
+    "next_review_date": "2027-08-15",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0152_coveragepositioncriteria_reduction_mammoplasty_for_macromastia.pdf"
+   },
+   "new": {
+    "source_id": "breast_reduction|Cigna|future",
+    "sha256": "2c0a8e507257272bf00eb06a092797eae6162df86a56dd7e0acec7151ac440a7",
+    "policy_number": "0152",
+    "effective_date": "2026-11-15",
+    "last_review_date": null,
+    "next_review_date": "2027-08-15",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_Future/mm_0152_coveragepositioncriteria_reduction_mammoplasty_for_macromastia.pdf"
+   }
+  },
+  "similarity": 0.9979,
+  "n_changes": 1,
+  "changes": [
+   {
+    "op": "replace",
+    "old_location": "page 1",
+    "new_location": "page 1",
+    "old": [
+     "Medical Coverage Policy Effective Date .................. 11/15/2026 Next Review Date .............. 8/15/2027 Breast Reduction Table of Contents Background and Supporting Information .. 4 Related Coverage Resources Acup"
+    ],
+    "new": [
+     "Medical Coverage Policy Effective Date .................. 11/15/2026 Next Review Date .............. 8/15/2027 Breast Reduction Table of Contents Background and Supporting Related Coverage Resources Acupuncture Breast Re"
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "old": {
+    "source_id": "bariatric_surgery|Medicare|previous",
+    "sha256": "07242f94f0edf3309a8d53cc95f0ececde21e4f8dbb97619bc2caa00ad9f8a74",
+    "policy_number": "NCD 100.1 v4",
+    "effective_date": "2012-06-27",
+    "last_review_date": null,
+    "next_review_date": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=4"
+   },
+   "new": {
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "sha256": "e7dcdab793a58a3d2cf51f43cc8e2339cf9c70678ef455014717e81c82fb7ffb",
+    "policy_number": "NCD 100.1 v5",
+    "effective_date": "2013-09-24",
+    "last_review_date": null,
+    "next_review_date": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5"
+   }
+  },
+  "similarity": 0.6,
+  "n_changes": 8,
+  "changes": [
+   {
+    "op": "replace",
+    "old_location": "field: title",
+    "new_location": "field: title",
+    "old": [
+     "Bariatric Surgery for Treatment of Morbid Obesity Incident to a physician's professional Service, Inpatient Hospital Services, Physicians' Services A.",
+     "General Bariatric surgery procedures are performed to treat comorbid conditions associated with morbid obesity."
+    ],
+    "new": [
+     "Bariatric Surgery for Treatment of Co-Morbid Conditions Related to Morbid Obesity Incident to a physician's professional Service, Inpatient Hospital Services, Physicians' Services Please note, sections 40.5, 100.8, 100.1",
+     "General Obesity may be caused by medical conditions such as hypothyroidism, Cushing's disease, and hypothalamic lesions, or can aggravate a number of cardiac and respiratory diseases as well as diabetes and hypertension.",
+     "Non-surgical services in connection with the treatment of obesity are covered when such services are an integral and necessary part of a course of treatment for one of these medical conditions.",
+     "In addition, supplemented fasting is a type of very low calorie weight reduction regimen used to achieve rapid weight loss.",
+     "The reduced calorie intake is supplemented by a mixture of protein, carbohydrates, vitamins, and minerals.",
+     "Serious questions exist about the safety of prolonged adherence for 2 months or more to a very low calorie weight reduction regimen as a general treatment for obesity, because of instances of cardiopathology and sudden d",
+     "Bariatric surgery procedures are performed to treat comorbid conditions associated with morbid obesity."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: item_service_description",
+    "new_location": "field: item_service_description",
+    "old": [
+     "Biliopancreatic Diversion with Duodenal Switch (BPD/DS) The BPD achieves weight loss by gastric restriction and malabsorption."
+    ],
+    "new": [
+     "Biliopancreatic Diversion with Duodenal Switch (BPD/DS) or Gastric Reduction Duodenal Switch (BPD/GRDS) The BPD achieves weight loss by gastric restriction and malabsorption."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: item_service_description",
+    "new_location": "field: item_service_description",
+    "old": [
+     "The partial BPD/DS is a variant of the BPD procedure."
+    ],
+    "new": [
+     "The partial BPD/DS or BPD/GRDS is a variant of the BPD procedure."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: item_service_description",
+    "new_location": "field: item_service_description",
+    "old": [
+     "BPD/DS procedures can be open or laparoscopic. 3."
+    ],
+    "new": [
+     "BPD/DS or BPD/GRDS procedures can be open or laparoscopic. 3."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Nationally Covered Indications Effective for services performed on and after February 21, 2006, Open and laparoscopic Roux-en-Y gastric bypass (RYGBP), open and laparoscopic Biliopancreatic Diversion with Duodenal Switch",
+     "These procedures are only covered when performed at facilities that are: (1) certified by the American College of Surgeons as a Level 1 Bariatric Surgery Center (program standards and requirements in effect on February 1",
+     "Effective for services performed on and after February 12, 2009, the Centers for Medicare & Medicaid Services (CMS) determines that Type 2 diabetes mellitus is a co- morbidity for purposes of this NCD.",
+     "A list of approved facilities and their approval dates are listed and maintained on the CMS Coverage Web site at http://www.cms.hhs.gov/center/coverage.asp , and published in the Federal Register."
+    ],
+    "new": [
+     "Nationally Covered Indications Effective for services performed on and after February 21, 2006, Open and laparoscopic Roux-en-Y gastric bypass (RYGBP), open and laparoscopic Biliopancreatic Diversion with Duodenal Switch",
+     "Effective for dates of service on and after February 21, 2006, these procedures are only covered when performed at facilities that are: (1) certified by the American College of Surgeons as a Level 1 Bariatric Surgery Cen",
+     "Effective for dates of service on and after September 24, 2013, facilities are no longer required to be certified.",
+     "Effective for services performed on and after February 12, 2009, the Centers for Medicare & Medicaid Services (CMS) determines that Type 2 diabetes mellitus is a co-morbidity for purposes of this NCD.",
+     "A list of approved facilities and their approval dates are listed and maintained on the CMS Coverage Web site at http://www.cms.gov/Medicare/Medicare-General-Information/MedicareApprovedFacilitie/Bariatric-Surgery.html, "
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Nationally Non-Covered Indications The following bariatric surgery procedures are non-covered for all Medicare beneficiaries:"
+    ],
+    "new": [
+     "Nationally Non-Covered Indications Treatments for obesity alone remain non-covered.",
+     "Supplemented fasting is not covered under the Medicare program as a general treatment for obesity (see section D. below for discretionary local coverage).",
+     "The following bariatric surgery procedures are non-covered for all Medicare beneficiaries:"
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Open sleeve gastrectomy; and, Laparoscopic sleeve gastrectomy (prior to June 27, 2012) Open and laparoscopic vertical banded gastroplasty.",
+     "The two previous non-coverage determinations remain unchanged - Gastric Balloon (Section 100.11) and Intestinal Bypass (Section 100.8)."
+    ],
+    "new": [
+     "Open sleeve gastrectomy;",
+     "Laparoscopic sleeve gastrectomy (prior to June 27, 2012);",
+     "Open and laparoscopic vertical banded gastroplasty;",
+     "Intestinal bypass surgery; and, Gastric balloon for treatment of obesity."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Other Effective for services performed on and after June 27, 2012, Medicare Administrative Contractors acting within their respective jurisdictions may determine coverage of stand-alone laparoscopic sleeve gastrectomy (L"
+    ],
+    "new": [
+     "Other Effective for services performed on and after June 27, 2012, Medicare Administrative Contractors (MACs) acting within their respective jurisdictions may determine coverage of stand-alone laparoscopic sleeve gastrec",
+     "The beneficiary has a body-mass index (BMI) ≥ 35 kg/m 2 , The beneficiary has at least one co-morbidity related to obesity, and, The beneficiary has been previously unsuccessful with medical treatment for obesity.",
+     "The determination of coverage for any bariatric surgery procedures that are not specifically identified in an NCD as covered or non-covered, for Medicare beneficiaries who have a body-mass index ≥ 35, have at least one c",
+     "Where weight loss is necessary before surgery in order to ameliorate the complications posed by obesity when it coexists with pathological conditions such as cardiac and respiratory diseases, diabetes, or hypertension (a",
+     "The risks associated with the achievement of rapid weight loss must be carefully balanced against the risk posed by the condition requiring surgical treatment."
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "old": {
+    "source_id": "hyperbaric_oxygen|Medicare|previous",
+    "sha256": "7e034d55462d7c267a529e59620f95f7e403dd9e9cc24b6b008536b1699f65a9",
+    "policy_number": "NCD 20.29 v3",
+    "effective_date": "2006-06-19",
+    "last_review_date": null,
+    "next_review_date": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=3"
+   },
+   "new": {
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "sha256": "bb030506a6ad92d6fdfaa0e13ac5f37b385dac2af2fd1cddee8a643864fcaebd",
+    "policy_number": "NCD 20.29 v4",
+    "effective_date": "2017-04-03",
+    "last_review_date": null,
+    "next_review_date": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4"
+   }
+  },
+  "similarity": 0.9111,
+  "n_changes": 2,
+  "changes": [
+   {
+    "op": "replace",
+    "old_location": "field: title",
+    "new_location": "field: title",
+    "old": [
+     "Hyperbaric Oxygen Therapy Incident to a physician's professional Service, Outpatient Hospital Services Incident to a Physician's Service, Physicians' Services CIM 35-10 For purposes of coverage under Medicare, hyperbaric"
+    ],
+    "new": [
+     "Hyperbaric Oxygen Therapy Incident to a physician's professional Service, Outpatient Hospital Services Incident to a Physician's Service, Physicians' Services For purposes of coverage under Medicare, hyperbaric oxygen (H"
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Topical Application of Oxygen This method of administering oxygen does not meet the definition of HBO therapy as stated above.",
+     "Also, its clinical efficacy has not been established.",
+     "Therefore, no Medicare reimbursement may be made for the topical application of oxygen. §270.5 of this manual."
+    ],
+    "new": [
+     "Topical Application of Oxygen Section C-Topical Application of Oxygen has been removed from NCD 20.29.",
+     "Effective for dates of service on and after (04/03/17), Medicare Administrative Contractors (MACs) acting within their respective jurisdictions may determine coverage of topical application of oxygen for chronic non-heal",
+     "Cross reference: § 270.5 of this manual. (This NCD was last reviewed April 2017)"
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "old": {
+    "source_id": "vagus_nerve_stimulation|Medicare|previous",
+    "sha256": "a9bf65f835664ea690f6e1a5b6d511352e3c562c3bbe1deaa47fd07d77bfcb0a",
+    "policy_number": "NCD 160.18 v2",
+    "effective_date": "2007-05-04",
+    "last_review_date": null,
+    "next_review_date": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=230&ncdver=2"
+   },
+   "new": {
+    "source_id": "vagus_nerve_stimulation|Medicare|baseline",
+    "sha256": "63b933649b10647e4dbcb715922aa909075cbc90baceb61b36de3490195422aa",
+    "policy_number": "NCD 160.18 v3",
+    "effective_date": "2019-02-15",
+    "last_review_date": null,
+    "next_review_date": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=230&ncdver=3"
+   }
+  },
+  "similarity": 0.1351,
+  "n_changes": 4,
+  "changes": [
+   {
+    "op": "replace",
+    "old_location": "field: title",
+    "new_location": "field: title",
+    "old": [
+     "Vagus Nerve Stimulation (VNS) No Benefit Category A.",
+     "General VNS is a pulse generator, similar to a pacemaker, that is surgically implanted under the skin of the left chest and an electrical lead (wire) is connected from the generator to the left vagus nerve."
+    ],
+    "new": [
+     "Vagus Nerve Stimulation (VNS) Durable Medical Equipment, Incident to a physician's professional Service, Physicians' Services A.",
+     "General Vagus Nerve Stimulation (VNS) is a pulse generator, similar to a pacemaker, that is surgically implanted under the skin of the left chest and an electrical lead (wire) is connected from the generator to the left "
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: item_service_description",
+    "new_location": "field: item_service_description",
+    "old": [
+     "FDA approved VNS for treatment of refractory epilepsy in 1997 and for resistant depression in 2005."
+    ],
+    "new": [
+     "The Food and Drug Administration (FDA) approved VNS for treatment of refractory epilepsy in 1997 and for resistant depression in 2005."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "C."
+    ],
+    "new": [
+     "Effective for services performed on or after February 15, 2019, the Centers for Medicare & Medicaid Services (CMS) will cover FDA-approved VNS devices for treatment resistant depression (TRD) through Coverage with Eviden",
+     "Each study must be approved by CMS and as a fully-described, written part of its protocol, must address whether VNS improves health outcomes for TRD patients compared to a control group, by answering all of the following",
+     "The details of the prospective longitudinal study must be described in the original protocol for the double-blind, randomized, placebo-controlled trial.",
+     "Response is defined as a ≥ 50% improvement in depressive symptoms from baseline, as measured by a guideline recommended depression scale assessment tool.",
+     "Remission is defined as being below the threshold on a guideline recommended depression scale assessment tool.",
+     "The following research questions must be addressed in a separate analysis for patients with bipolar and unipolar disease.",
+     "Research Questions:",
+     "What is the rate of response (defined as person months of response/total months of study participation)? What is the rate of remission (defined as person months of response/total months of study participation)? What is t"
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Effective for services performed on or after May 4, 2007, VNS is not reasonable and necessary for resistant depression. (Information on the national coverage analysis leading to this determination can be found at: http:/",
+     "Other Also see §160, \"Electrical Nerve Stimulators.\" (This NCD last reviewed May 2007.)"
+    ],
+    "new": [
+     "VNS is non-covered for the treatment of TRD when furnished outside of a CMS-approved CED study.",
+     "All other indications of VNS for the treatment of depression are nationally non-covered.",
+     "D.",
+     "Other Patients implanted with a VNS device for TRD may receive a VNS device replacement if it is required due to the end of battery life, or any other device-related malfunction. (This NCD last reviewed February 2019.) C"
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "old": {
+    "source_id": "transcatheter_aortic_valve|Medicare|previous",
+    "sha256": "adced2f99107ba4d172af64c4c90035d92abddc84cf08afd6b776de78ade30c6",
+    "policy_number": "NCD 20.32 v2",
+    "effective_date": "2019-06-21",
+    "last_review_date": null,
+    "next_review_date": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=355&ncdver=2"
+   },
+   "new": {
+    "source_id": "transcatheter_aortic_valve|Medicare|baseline",
+    "sha256": "912fac9cae42a02b67951f558d192b67f8530a060abbd713106fddf0a3c059a8",
+    "policy_number": "NCD 20.32 v3",
+    "effective_date": "2026-09-10",
+    "last_review_date": null,
+    "next_review_date": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=355&ncdver=3"
+   }
+  },
+  "similarity": 0.0719,
+  "n_changes": 5,
+  "changes": [
+   {
+    "op": "replace",
+    "old_location": "field: item_service_description",
+    "new_location": "field: item_service_description",
+    "old": [
+     "General Transcatheter aortic valve replacement (TAVR - also known as TAVI or transcatheter aortic valve implantation) is used in the treatment of aortic stenosis."
+    ],
+    "new": [
+     "General Transcatheter aortic valve replacement (TAVR - also known as TAVI or transcatheter aortic valve implantation) is used in the treatment of aortic valve diseases."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Nationally Covered Indications The Centers for Medicare & Medicaid Services (CMS) covers transcatheter aortic valve replacement (TAVR) under Coverage with Evidence Development (CED) with the following conditions:",
+     "A.",
+     "TAVR is covered for the treatment of symptomatic aortic valve stenosis when furnished according to a Food and Drug Administration (FDA)-approved indication and when all of the following conditions are met:",
+     "The procedure is furnished with a complete aortic valve and implantation system that has received FDA premarket approval (PMA) for that system's FDA approved indication.",
+     "The patient (preoperatively and postoperatively) is under the care of a heart team: a cohesive, multi-disciplinary, team of medical professionals."
+    ],
+    "new": [
+     "Nationally Covered Indications The Centers for Medicare & Medicaid Services (CMS) covers transcatheter aortic valve replacement (TAVR) for severe aortic valve stenosis (or aortic stenosis (AS)) when furnished with a comp",
+     "Patient Criteria TAVR is covered for the treatment of Medicare beneficiaries with:",
+     "Symptomatic severe AS under§ 1862(a)(l)(A) of the Social Security Act (the Act).",
+     "Asymptomatic severe AS under coverage with evidence development (CED), § 1862(a)(1)(E) of the Act.",
+     "Provisions in B2 and B3 below apply to all TAVR procedures furnished under the NCD; provision B4 applies only to TAVR procedures furnished under CED. 2.",
+     "Physician and Heart Team Criteria Heart Team:",
+     "The patient (preoperatively and postoperatively) is under the care of a heart team: a cohesive, multi-disciplinary team of medical professionals with a specialized focus in cardiac care."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "The heart team includes the following:",
+     "Cardiac surgeon and an interventional cardiologist experienced in the care and treatment of aortic stenosis who have: independently examined the patient face-to-face, evaluated the patient’s suitability for surgical aort",
+     "Providers from other physician groups as well as advanced patient practitioners, nurses, research personnel and administrators.",
+     "The heart team's interventional cardiologist(s) and cardiac surgeon(s) must jointly participate in the intra-operative technical aspects of TAVR.",
+     "TAVR must be furnished in a hospital with the appropriate infrastructure that includes but is not limited to:",
+     "On-site heart valve surgery and interventional cardiology programs, Post-procedure intensive care facility with personnel experienced in managing patients who have undergone open-heart valve procedures, Appropriate volum",
+     "There are two sets of qualifications; the first set outlined below is for hospital programs and heart teams without previous TAVR experience and the second set is for those with TAVR experience.",
+     "Qualifications to begin a TAVR program for hospitals without TAVR experience:"
+    ],
+    "new": [
+     "Heart teams include the following:",
+     "At least one cardiac surgeon and one interventional cardiologist experienced in the care and treatment of aortic valve diseases and each with clinical privileges at the hospital where the TAVR will be furnished; and Adva",
+     "Patient Evaluation:",
+     "Suitability for surgical aortic valve replacement (SAVR), TAVR, close surveillance, and palliative care must be evaluated based on individual clinical, anatomical, and procedural characteristics, and lifetime management ",
+     "These evaluations must be documented and made available to other heart team members, the patient, and other clinicians involved in the patient’s care as appropriate, prior to the day of the procedure.",
+     "Evaluations must include:",
+     "An initial evaluation by the heart team, which could be asynchronous using medical records to identify patient suitability for TAVR or other treatments, and includes input from both cardiac surgery and interventional car",
+     "This cannot be satisfied through a virtual encounter."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Director, Coverage and Analysis Group Re:",
+     "TAVR CED Centers for Medicare & Medicaid Services (CMS) 7500 Security Blvd., Mail Stop S3-02-01 Baltimore, MD 21244-1850 Email address for protocol submissions: clinicalstudynotification@cms.hhs.gov Email subject line: “"
+    ],
+    "new": [
+     "Director, Coverage and Analysis Group Re:TAVR CED Centers for Medicare & Medicaid Services (CMS) 7500 Security Blvd., Mail Stop S3-02-0l Baltimore, MD 21244-1850 Email address for protocol submissions: clinicalstudynotif"
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Nationally Non-Covered Indications TAVR is not covered for patients in whom existing co-morbidities would preclude the expected benefit from correction of the aortic stenosis.",
+     "D.",
+     "Other NA (This NCD last reviewed June 2019.) CED page"
+    ],
+    "new": [
+     "Nationally Non-Covered Indications N/A D.",
+     "Other In addition to the national coverage described above, Medicare Administrative Contractors (MACs) may make reasonable and necessary determinations under section 1862(a)(l)(A) for any other beneficiary seeking covera",
+     "This NCD does not apply to use of TAVR in emergency scenarios; coverage for this use is at MAC discretion.",
+     "Nothing in this NCD precludes coverage of TAVR through NCD 310.1 (Clinical Trial Policy) or through the Investigational Device Exemption (IDE) Policy. (This NCD last reviewed September 2026.) CED page"
+    ]
+   }
+  ]
+ },
+ {
+  "meta": {
+   "old": {
+    "source_id": "cochlear_implants|Medicare|previous",
+    "sha256": "1b21900faed9c38e297c7fff2ece39230423fd8b3710179e7c76f86aff53afc8",
+    "policy_number": "NCD 50.3 v2",
+    "effective_date": "2005-04-04",
+    "last_review_date": null,
+    "next_review_date": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=2"
+   },
+   "new": {
+    "source_id": "cochlear_implants|Medicare|baseline",
+    "sha256": "7258639abc66c8cdb3cebdf80fc042b4d945f71a5dd824854a2d731a7bcc95f9",
+    "policy_number": "NCD 50.3 v3",
+    "effective_date": "2022-09-26",
+    "last_review_date": null,
+    "next_review_date": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=3"
+   }
+  },
+  "similarity": 0.5714,
+  "n_changes": 4,
+  "changes": [
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Nationally Covered Indications 1.",
+     "Effective for services performed on or after April 4, 2005, cochlear implantation may be covered for treatment of bilateral pre- or-post-linguistic, sensorineural, moderate-to-profound hearing loss in individuals who dem",
+     "Limited benefit from amplification is defined by test scores of less than or equal to 40% correct in the best-aided listening condition on tape-recorded tests of open-set sentence cognition.",
+     "Medicare coverage is provided only for those patients who meet all of the following selection guidelines."
+    ],
+    "new": [
+     "Nationally Covered Indications Effective for services performed on or after September 26, 2022, cochlear implantation may be covered for treatment of bilateral pre- or post-linguistic, sensorineural, moderate-to-profound",
+     "Limited benefit from amplification is defined by test scores of less than or equal to 60% correct in the best-aided listening condition on recorded tests of open-set sentence recognition.",
+     "Patients must meet all of the following criteria."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "No contraindications to surgery; and The device must be used in accordance with Food and Drug Administration (FDA)-approved labeling. 2.",
+     "Effective for services performed on or after April 4, 2005, cochlear implantation may be covered for individuals meeting the selection guidelines above and with hearing test scores of greater than 40% and less than or eq"
+    ],
+    "new": [
+     "No contraindications to surgery; and The device must be used in accordance with Food and Drug Administration (FDA)-approved labeling."
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Nationally Non-Covered Indications Medicare beneficiaries not meeting all of the coverage criteria for cochlear implantation listed are deemed not eligible for Medicare coverage under section 1862(a)(1)(A) of the Social "
+    ],
+    "new": [
+     "Nationally Non-Covered Indications Medicare beneficiaries not meeting all of the coverage criteria for cochlear implantation listed in Section B are deemed not eligible for Medicare coverage except as described in Sectio"
+    ]
+   },
+   {
+    "op": "replace",
+    "old_location": "field: indications_limitations",
+    "new_location": "field: indications_limitations",
+    "old": [
+     "Other All other indications for cochlear implantation not otherwise indicated as nationally covered or non-covered above remain at local Medicare Administrator Contractor discretion.",
+     "CED page"
+    ],
+    "new": [
+     "Other CMS may provide coverage of cochlear implants for beneficiaries not meeting the coverage criteria listed in Section B when performed in the context of FDA-approved category B investigational device exemption clinic"
+    ]
+   }
+  ]
+ }
+]

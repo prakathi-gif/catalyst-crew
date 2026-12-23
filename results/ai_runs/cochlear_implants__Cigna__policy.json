@@ -1,0 +1,165 @@
+{
+  "source_id": "cochlear_implants|Cigna|policy",
+  "sha256": "6514b27c87da365c3f78b6a999f04c6252f6698ef12148083b4eb705bf813acb",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "0190",
+      "status": "stated",
+      "quote": "Coverage Policy Number .. 0190",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "2026-11-15",
+      "status": "stated",
+      "quote": "Effective Date .. 11/15/2026",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": "2027-11-15",
+      "status": "stated",
+      "quote": "Next Review Date .. 11/15/2027",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "min_pta_db_adult": {
+      "value": 70,
+      "status": "stated",
+      "quote": "Pure-tone average (PTA) of ≥70 decibels (dB) hearing loss (HL) in the ear(s) to be",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "sentence_score_max_pct": {
+      "value": 60,
+      "status": "stated",
+      "quote": "Aided speech perception testing scores of ≤60% on open-set sentence",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "hearing_aid_trial": {
+      "value": "3_months",
+      "status": "stated",
+      "quote": "Limited benefit from a three-month hearing aid trial",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "pediatric_min_age_months": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "cochlear_bilateral_hearing_loss",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "A unilateral or bilateral traditional cochlear implant* is considered medically necessary in",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "cochlear_single_sided_or_asymmetric",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "for the treatment of bilateral or unilateral sensorineural hearing loss",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "cochlear_hybrid_implant",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "considered medically necessary for individuals 18 years of age or older who have",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "cochlear_tinnitus_only",
+      "population": "adult",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "is considered not medically necessary.",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

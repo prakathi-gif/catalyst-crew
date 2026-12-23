@@ -1,0 +1,110 @@
+{
+  "source_id": "transcatheter_aortic_valve|Medicare|baseline",
+  "sha256": "912fac9cae42a02b67951f558d192b67f8530a060abbd713106fddf0a3c059a8",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "medicare_ffs",
+      "status": "stated",
+      "quote": "TAVR is covered for the treatment of Medicare beneficiaries with:",
+      "location": "field: indications_limitations",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "symptoms_required": {
+      "value": "no",
+      "status": "stated",
+      "quote": "Asymptomatic severe AS under coverage with evidence development (CED)",
+      "location": "field: indications_limitations",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "min_ejection_fraction_pct": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "heart_team_evaluation_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "An initial evaluation by the heart team",
+      "location": "field: indications_limitations",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "in_person_operator_evaluation_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "An in-person evaluation by a heart team TAVR operator. This cannot be satisfied through a virtual encounter.",
+      "location": "field: indications_limitations",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "facility_volume_requirement": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "15 of which must be TAVR, every year",
+      "location": "field: indications_limitations",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "tavr_symptomatic_severe_aortic_stenosis",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Symptomatic severe AS under",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "tavr_asymptomatic_severe_aortic_stenosis",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Asymptomatic severe AS under coverage with evidence development (CED)",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

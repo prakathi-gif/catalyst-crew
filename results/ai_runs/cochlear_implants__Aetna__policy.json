@@ -1,0 +1,151 @@
+{
+  "source_id": "cochlear_implants|Aetna|policy",
+  "sha256": "8803d4b04c758b68f45278536f82c1d27abc2e1eedc4117b78f81f1824c46a25",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "0013",
+      "status": "stated",
+      "quote": "Number: 0013",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "1995-08-02",
+      "status": "stated",
+      "quote": "Effective: 08/02/1995",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": "2026-08-18",
+      "status": "stated",
+      "quote": "Last Review 08/18/2026",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": "2027-01-14",
+      "status": "stated",
+      "quote": "Next Review: 01/14/2027",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "min_pta_db_adult": {
+      "value": 60,
+      "status": "stated",
+      "quote": "Member has a pure-tone average (PTA) greater than or equal to 60 dB HL",
+      "location": "Medical Necessity > Cochlear Implant",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "sentence_score_max_pct": {
+      "value": 60,
+      "status": "stated",
+      "quote": "test scores of less than or equal to 60% correct in the best-aided listening condition",
+      "location": "Medical Necessity > Cochlear Implant",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "hearing_aid_trial": {
+      "value": "30_days",
+      "status": "stated",
+      "quote": "must have completed a hearing aid trial of at least 30 days with aids worn full time (8 hours per day)",
+      "location": "Medical Necessity > Cochlear Implant",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "pediatric_min_age_months": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "cochlear_bilateral_hearing_loss",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Aetna considers uniaural (monaural) or binaural (bilateral) cochlear implantation a medically necessary prosthetic for adults aged 18 years and older",
+        "location": "Medical Necessity > Cochlear Implant",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "cochlear_single_sided_or_asymmetric",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Aetna considers uniaural (monaural) cochlear implantation medically necessary for individuals aged 1 year and older with single sided deafness (SSD) or asymmetric hearing loss (AHL)",
+        "location": "Medical Necessity > Cochlear Implant",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "cochlear_hybrid_implant",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Aetna considers FDA-approved hybrid cochlear implants (e.g., the Nucleus Hybrid L24 Cochlear Implant System) medically necessary for individuals 18 years of age and older",
+        "location": "Hybrid Cochlear Implants",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

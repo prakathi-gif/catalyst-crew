@@ -1,0 +1,211 @@
+{
+  "source_id": "bariatric_surgery|Medicare|baseline",
+  "sha256": "e7dcdab793a58a3d2cf51f43cc8e2339cf9c70678ef455014717e81c82fb7ffb",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "medicare_ffs",
+      "status": "stated",
+      "quote": "covered for Medicare beneficiaries",
+      "location": "field: indications_limitations",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "NCD 100.1 v5",
+      "status": "stated",
+      "quote": "Bariatric Surgery for Treatment of Co-Morbid Conditions Related to Morbid Obesity",
+      "location": "field: title",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "2013-09-24",
+      "status": "stated",
+      "quote": "Effective for dates of service on and after September 24, 2013, facilities are no longer required to be certified.",
+      "location": "field: indications_limitations",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_min_age": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_bmi_alone": {
+      "value": "not_covered",
+      "status": "stated",
+      "quote": "Treatments for obesity alone remain non-covered.",
+      "location": "field: indications_limitations",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_bmi_with_comorbidity": {
+      "value": 35,
+      "status": "stated",
+      "quote": "have a body-mass index ≥ 35, have at least one co-morbidity related to obesity",
+      "location": "field: indications_limitations",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adolescent_coverage": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "weight_loss_program_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_failed_weight_loss_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "have been previously unsuccessful with medical treatment for obesity",
+      "location": "field: indications_limitations",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "gastric_bypass_rygb",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Open and laparoscopic Roux-en-Y gastric bypass (RYGBP)",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "bpd_ds",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "open and laparoscopic Biliopancreatic Diversion with Duodenal Switch (BPD/DS)",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "adjustable_gastric_band",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "laparoscopic adjustable gastric banding (LAGB) are covered",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "sleeve_gastrectomy",
+      "population": "adult",
+      "decision": {
+        "value": "local_discretion",
+        "status": "stated",
+        "quote": "may determine coverage of stand-alone laparoscopic sleeve gastrectomy (LSG)",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "vertical_banded_gastroplasty",
+      "population": "adult",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "Open and laparoscopic vertical banded gastroplasty;",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "intragastric_balloon",
+      "population": "adult",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "Gastric balloon for treatment of obesity.",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

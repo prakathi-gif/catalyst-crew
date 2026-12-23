@@ -1,0 +1,344 @@
+{
+  "source_id": "bariatric_surgery|Cigna|policy",
+  "sha256": "120c728b0adc91403d032799087d9568890893bdddfe6d76f2a20854dece44d6",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "commercial",
+      "status": "stated",
+      "quote": "The following Coverage Policy applies to health benefit plans administered by Cigna Companies.",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "0051",
+      "status": "stated",
+      "quote": "Medical Coverage Policy: 0051",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "2026-07-15",
+      "status": "stated",
+      "quote": "Effective Date .. 7/15/2026",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": "2027-07-15",
+      "status": "stated",
+      "quote": "Next Review Date .. 7/15/2027",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_min_age": {
+      "value": 18,
+      "status": "stated",
+      "quote": "Bariatric surgery for the treatment of obesity in an adult (age ≥ 18 years)",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_bmi_alone": {
+      "value": 35,
+      "status": "stated",
+      "quote": "BMI (Body Mass Index) ≥35 kg/m2 (class 2 obesity)",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_bmi_with_comorbidity": {
+      "value": 30,
+      "status": "stated",
+      "quote": "BMI (Body Mass Index) 30–34.9 kg/m2 (class 1 obesity)",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adolescent_coverage": {
+      "value": "covered",
+      "status": "stated",
+      "quote": "Bariatric surgery for the treatment of morbid obesity in an adolescent (age 11–17 years) is considered medically necessary",
+      "location": "page 6",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "weight_loss_program_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_failed_weight_loss_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "documentation of failure of weight loss by medical management",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "sleeve_gastrectomy",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Sleeve gastrectomy as a stand-alone or",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43843",
+        "43775"
+      ]
+    },
+    {
+      "procedure": "gastric_bypass_rygb",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Roux-en-Y gastric bypass (roux limb less than 150 cm)",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43846",
+        "43644"
+      ]
+    },
+    {
+      "procedure": "bpd_ds",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Biliopancreatic Diversion with Duodenal Switch (BPD/DS)",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43845"
+      ]
+    },
+    {
+      "procedure": "adjustable_gastric_band",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Adjustable silicone gastric banding (e.g., LAP-",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43843",
+        "43770"
+      ]
+    },
+    {
+      "procedure": "vertical_banded_gastroplasty",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Vertical band gastroplasty",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43842",
+        "43659"
+      ]
+    },
+    {
+      "procedure": "sadi_s",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Single-anastomosis duodenal-ileal bypass with Sleeve gastrectomy (SADI-S)",
+        "location": "page 4",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43999",
+        "43659"
+      ]
+    },
+    {
+      "procedure": "endoscopic_sleeve_gastroplasty",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Endoscopic sleeve gastroplasty 43889",
+        "location": "page 4",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43889"
+      ]
+    },
+    {
+      "procedure": "gastric_electrical_stimulation",
+      "population": "adult",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "Gastric electrical stimulation (GES) or gastric pacing",
+        "location": "page 4",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43881",
+        "64590"
+      ]
+    },
+    {
+      "procedure": "one_anastomosis_gastric_bypass",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Mini-gastric bypass/ One Anastomosis Gastric Bypass",
+        "location": "page 4",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43659",
+        "43843"
+      ]
+    },
+    {
+      "procedure": "intragastric_balloon",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Intragastric balloon (e.g., Orbera",
+        "location": "page 4",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43290",
+        "43999",
+        "0813T"
+      ]
+    },
+    {
+      "procedure": "transoral_outlet_reduction",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Transoral Outlet Reduction (TORe)",
+        "location": "page 4",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "43289",
+        "43499",
+        "C9785"
+      ]
+    },
+    {
+      "procedure": "vagus_nerve_blocking",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Vagus nerve blocking (e.g., Maestro",
+        "location": "page 5",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": [
+        "64999"
+      ]
+    },
+    {
+      "procedure": "sleeve_gastrectomy",
+      "population": "adolescent",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Bariatric surgery for the treatment of morbid obesity in an adolescent (age 11–17 years) is considered medically necessary using a covered procedure",
+        "location": "page 6",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

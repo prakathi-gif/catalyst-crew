@@ -1,0 +1,203 @@
+{
+  "source_id": "hyperbaric_oxygen|Cigna|policy",
+  "sha256": "e21b545e71489add47e014fab5098018c082faff33838334340a374c6c4a4295",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "0053",
+      "status": "stated",
+      "quote": "Coverage Policy Number .. 0053",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "2026-05-15",
+      "status": "stated",
+      "quote": "Effective Date .. 5/15/2026",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": "2027-05-15",
+      "status": "stated",
+      "quote": "Next Review Date .. 5/15/2027",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "diabetic_wound_max_sessions": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "hearing_loss_start_window": {
+      "value": "4_weeks",
+      "status": "stated",
+      "quote": "idiopathic sudden sensorineural hearing loss (ISSHL) within four weeks of symptom onset",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "hbot_thermal_burns",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "thermal burns, acute, requiring inpatient hospitalization",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_sudden_hearing_loss",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "idiopathic sudden sensorineural hearing loss (ISSHL) within four weeks of symptom onset",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_central_retinal_artery_occlusion",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "central retinal artery occlusion",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_intracranial_abscess",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "intracranial abscess",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_avascular_necrosis",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "avascular necrosis",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_severe_anemia",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "exceptional blood loss when transfusion is not an option",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_diabetic_lower_extremity_wounds",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Wagner grade III or higher diabetic wounds/ulcers of the lower extremities that have failed standard wound therapy",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_actinomycosis",
+      "population": "all",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "is considered not medically necessary for ANY of the following conditions: actinomycosis",
+        "location": "page 3",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

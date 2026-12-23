@@ -1,0 +1,262 @@
+{
+  "source_id": "bariatric_surgery|Aetna|policy",
+  "sha256": "d5e7bc06c93f3bf99705a58a6784e8c875d51839978629d22fc5517e87e26feb",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "0157",
+      "status": "stated",
+      "quote": "Number: 0157",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "1997-03-16",
+      "status": "stated",
+      "quote": "Effective: 03/16/1997",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": "2026-07-21",
+      "status": "stated",
+      "quote": "Last Review 07/21/2026",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": "2027-02-11",
+      "status": "stated",
+      "quote": "Next Review: 02/11/2027",
+      "location": "policy header",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_min_age": {
+      "value": 18,
+      "status": "stated",
+      "quote": "For adults aged 18 years or older, presence of persistent severe obesity",
+      "location": "Medical Necessity > Roux-en-Y",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_bmi_alone": {
+      "value": 40,
+      "status": "stated",
+      "quote": "Body mass index (BMI) (see Appendix ) greater than or equal to 40 kg/m 2",
+      "location": "Medical Necessity > Roux-en-Y",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adult_bmi_with_comorbidity": {
+      "value": 35,
+      "status": "stated",
+      "quote": "BMI greater than or equal to 35 kg/m 2 (or greater than or equal to 32.5 kg/m 2 for persons of Asian ancestry) measured prior to preoperative preparatory program in conjunction with any of the following severe co-morbidities",
+      "location": "Medical Necessity > Roux-en-Y",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "adolescent_coverage": {
+      "value": "covered",
+      "status": "stated",
+      "quote": "For adolescents who have completed bone growth (generally age of 13 in girls and age of 15 in boys), presence of obesity with BMI exceeding 40",
+      "location": "Medical Necessity > Roux-en-Y",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "weight_loss_program_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "Member has participated in an intensive multicomponent behavioral intervention designed to help participants achieve or maintain weight loss",
+      "location": "Medical Necessity > Roux-en-Y",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_failed_weight_loss_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "Member has attempted weight loss in the past without successful long-term weight reduction",
+      "location": "Medical Necessity > Roux-en-Y",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "hiatal_hernia_repair_separately_payable": {
+      "value": "no",
+      "status": "stated",
+      "quote": "Concurrent hiatus hernia repair in bariatric surgery is considered incidental and not separately reimbursable.",
+      "location": "Medical Necessity > Roux-en-Y",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "sleeve_gastrectomy",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "open or laparoscopic sleeve gastrectomy",
+        "location": "Medical Necessity > Roux-en-Y",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "gastric_bypass_rygb",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Open or laparoscopic short or long-limb Roux-en-Y gastric bypass (RYGB)",
+        "location": "Medical Necessity > Roux-en-Y",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "bpd_ds",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "open or laparoscopic biliopancreatic diversion (BPD) with or without duodenal switch (DS)",
+        "location": "Medical Necessity > Roux-en-Y",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "adjustable_gastric_band",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "laparoscopic adjustable silicone gastric banding (LASGB)",
+        "location": "Medical Necessity > Roux-en-Y",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "sadi_s",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "open or laparoscopic single anastomosis duodenal-ileal switch (SADI-S)",
+        "location": "Medical Necessity > Roux-en-Y",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "vertical_banded_gastroplasty",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Open or laparoscopic vertical banded gastroplasty (VBG) is considered medically necessary for members who meet the selection criteria for obesity surgery and who are at increased risk",
+        "location": "Vertical Banded Gastroplasty",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "intragastric_balloon",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Intragastric balloon (e.g., the Obalon Balloon System",
+        "location": "Experimental, Investigational, or Unproven",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "transoral_outlet_reduction",
+      "population": "adult",
+      "decision": {
+        "value": "unproven",
+        "status": "stated",
+        "quote": "Endoscopic outlet reduction (transoral outlet reduction (TORe)) for treatment of weight gain after Roux-en-Y gastric bypass",
+        "location": "Experimental, Investigational, or Unproven",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "sleeve_gastrectomy",
+      "population": "adolescent",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "For adolescents who have completed bone growth (generally age of 13 in girls and age of 15 in boys), presence of obesity with BMI exceeding 40",
+        "location": "Medical Necessity > Roux-en-Y",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

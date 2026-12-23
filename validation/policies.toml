@@ -1,0 +1,26 @@
+# Validation set (re-scoped for the 2026-12-24 09:00 deadline).
+# Sampling: the build-first topic (bariatric surgery) at all 3 core payers,
+# so every payer is covered, plus one payment policy so payment fields are
+# scored too. Split chosen BEFORE any extraction was run:
+#   tune    = used to fix prompts and rules
+#   holdout = scored once, at the end, after prompts are frozen
+
+[[policy]]
+id = "V1"
+source_id = "bariatric_surgery|UnitedHealthcare|policy"
+split = "tune"
+
+[[policy]]
+id = "V2"
+source_id = "bariatric_surgery|Aetna|policy"
+split = "holdout"
+
+[[policy]]
+id = "V3"
+source_id = "bariatric_surgery|Cigna|policy"
+split = "holdout"
+
+[[policy]]
+id = "V4"
+source_id = "pay_telehealth|UnitedHealthcare|payment"
+split = "holdout"

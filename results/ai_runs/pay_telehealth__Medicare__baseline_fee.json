@@ -1,0 +1,72 @@
+{
+  "source_id": "pay_telehealth|Medicare|baseline_fee",
+  "sha256": "eba40b9015567def1202cbe6fcf835b97df2d6e4a0c9502753263a2a276fa4a1",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "medicare_ffs",
+      "status": "stated",
+      "quote": "The Medicare payment amount for telehealth services described under",
+      "location": "414.65",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "42 CFR 414.65",
+      "status": "stated",
+      "quote": "42 CFR 414.65",
+      "location": "Title 42",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "originating_site_fee_payable": {
+      "value": "conditional",
+      "status": "stated",
+      "quote": "No originating site facility fee payment is made to an originating site described in",
+      "location": "414.65",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "bundling_rule": {
+      "value": "Only the originating site may bill the facility fee; the distant-site practitioner may not.",
+      "status": "stated",
+      "quote": "The distant site physician or practitioner may not bill for or receive payment for facility fees associated with the professional service",
+      "location": "414.65",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": []
+}

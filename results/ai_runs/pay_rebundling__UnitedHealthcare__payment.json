@@ -1,0 +1,206 @@
+{
+  "source_id": "pay_rebundling|UnitedHealthcare|payment",
+  "sha256": "cf13bf0a8c37372ed965e553ac500ca08da659b9de8de56aaa63b934a49c46f1",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "commercial",
+      "status": "stated",
+      "quote": "This Reimbursement Policy applies to all UnitedHealthcare Commercial benefit plans.",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "2026R0056A",
+      "status": "stated",
+      "quote": "Policy Number 2026R0056A",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "bundling_rule": {
+      "value": "Codes that are incidental, mutually exclusive, transferred or unbundled are not paid separately unless an appropriate modifier is reported.",
+      "status": "stated",
+      "quote": "UnitedHealthcare will not reimburse services determined to be Incidental, Mutually Exclusive, Transferred, or Unbundled to a more comprehensive service unless the codes are reported with an appropriate modifier.",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "bypass_modifiers": {
+      "value": [
+        "25",
+        "50",
+        "57",
+        "58",
+        "59",
+        "78",
+        "79",
+        "91",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "LC",
+        "LD",
+        "LM",
+        "LT",
+        "RC",
+        "RI",
+        "RT",
+        "TA",
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9",
+        "FA",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "XE",
+        "XP",
+        "XS",
+        "XU"
+      ],
+      "status": "stated",
+      "quote": "UnitedHealthcare recognizes the following designated modifiers under this reimbursement policy:",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "edit_sources": {
+      "value": "CPT, CMS NCCI edits, CMS policy, specialty societies",
+      "status": "stated",
+      "quote": "CMS National Correct Coding Initiative (CCI) edits",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "edit_update_frequency": {
+      "value": "quarterly",
+      "status": "stated",
+      "quote": "Rebundling edits are updated quarterly.",
+      "location": "page 4",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "modifier_25_rule": {
+      "value": "Only for a significant, separately identifiable E/M service; E/M is included in many medicine-section codes.",
+      "status": "stated",
+      "quote": "Modifier 25 should only be used to report a significant and separately identifiable E/M service",
+      "location": "page 5",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "lab_modifier_76_payable": {
+      "value": "no",
+      "status": "stated",
+      "quote": "Separate consideration for reimbursement will not be given to laboratory codes reported with modifier 76.",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "informational_modifier_rule": {
+      "value": "LT/RT are informational and do not bypass bundling.",
+      "status": "stated",
+      "quote": "LT is an informational modifier and does not distinguish a distinct and separate anatomic location.",
+      "location": "page 4",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "payment_effect": {
+      "value": "For mutually exclusive pairs only one service is allowed.",
+      "status": "stated",
+      "quote": "is considered submitted in error and only one of the services is allowed",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "documentation_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "overpayment_notice_months": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": []
+}

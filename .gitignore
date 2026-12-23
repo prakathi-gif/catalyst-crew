@@ -1,0 +1,26 @@
+# Secrets
+.env
+*.key
+
+# Downloaded policy files, raw caches and CMS reference downloads (never commit)
+.cache/
+data/raw/
+data/cache/
+data/refdata/
+
+# Local database and LLM response cache
+*.sqlite
+*.db
+llm_cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+data/manual/
+
+# Local run logs
+*.log

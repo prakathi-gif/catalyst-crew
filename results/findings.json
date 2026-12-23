@@ -1,0 +1,6090 @@
+[
+ {
+  "kind": "conflict",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Single-anastomosis duodenal switch (SADI-S) (adult): covered by Aetna, Cigna; not covered or unproven at UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "open or laparoscopic single anastomosis duodenal-ileal switch (SADI-S)",
+    "location": "Medical Necessity > Roux-en-Y",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Single-anastomosis duodenal-ileal bypass with Sleeve gastrectomy (SADI-S)",
+    "location": "page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43999",
+     "43659"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Single-anastomosis duodenal switch (also known as duodenal switch with single anastomosis",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Pull paid claims for this procedure (codes 43659, 43999) under UnitedHealthcare. Its policy does not cover it, so each paid claim is a lead to check for an approved exception or a coding issue.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F001"
+ },
+ {
+  "kind": "conflict",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Vertical banded gastroplasty (adult): covered by Aetna, Cigna; not covered or unproven at Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Open or laparoscopic vertical banded gastroplasty (VBG) is considered medically necessary for members who meet the selection criteria for obesity surgery and who are at increased…",
+    "location": "Vertical Banded Gastroplasty",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Vertical band gastroplasty",
+    "location": "page 3",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43842",
+     "43659"
+    ]
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Open and laparoscopic vertical banded gastroplasty;",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5",
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Medicare does not cover this procedure, but Aetna, Cigna do. Compare claim volumes (codes 43659, 43842) and confirm the commercial criteria were documented.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F002"
+ },
+ {
+  "kind": "conflict",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Endoscopic sleeve gastroplasty (adult): covered by Cigna; not covered or unproven at UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Endoscopic sleeve gastroplasty 43889",
+    "location": "page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43889"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Endoscopic sleeve gastroplasty (includes OverStitch)",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Pull paid claims for this procedure (codes 43889) under UnitedHealthcare. Its policy does not cover it, so each paid claim is a lead to check for an approved exception or a coding issue.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F003"
+ },
+ {
+  "kind": "conflict",
+  "topic": "cochlear_implants",
+  "field": "indication",
+  "title": "Cochlear implant for single-sided or asymmetric hearing loss (adult): covered by Aetna, Cigna, UnitedHealthcare; not covered or unproven at Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Aetna considers uniaural (monaural) cochlear implantation medically necessary for individuals aged 1 year and older with single sided deafness (SSD) or asymmetric hearing loss…",
+    "location": "Medical Necessity > Cochlear Implant",
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
+    "source_id": "cochlear_implants|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "for the treatment of bilateral or unilateral sensorineural hearing loss",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Medicare beneficiaries not meeting all of the coverage criteria for cochlear implantation listed in Section B are deemed not eligible for Medicare coverage",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=3",
+    "source_id": "cochlear_implants|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "for single sided or asymmetric Sensorineural Hearing Loss in adults ages 18 and older",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+    "source_id": "cochlear_implants|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Medicare does not cover this procedure, but Aetna, Cigna, UnitedHealthcare do. Compare claim volumes and confirm the commercial criteria were documented.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F004"
+ },
+ {
+  "kind": "conflict",
+  "topic": "hyperbaric_oxygen",
+  "field": "indication",
+  "title": "HBOT for thermal burns (all): covered by Aetna, Cigna, UnitedHealthcare; not covered or unproven at Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Acute thermal burns (twice daily for up to 30 sessions)",
+    "location": "Medical Necessity",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+    "source_id": "hyperbaric_oxygen|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "thermal burns, acute, requiring inpatient hospitalization",
+    "location": "page 3",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Skin burns (thermal).",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Thermal burns, second or third degree",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Medicare does not cover this procedure, but Aetna, Cigna, UnitedHealthcare do. Compare claim volumes and confirm the commercial criteria were documented.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F005"
+ },
+ {
+  "kind": "conflict",
+  "topic": "hyperbaric_oxygen",
+  "field": "indication",
+  "title": "HBOT for sudden sensorineural hearing loss (all): covered by Aetna, Cigna, UnitedHealthcare; not covered or unproven at Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Idiopathic sudden sensorineural hearing loss (SSHL) - SSHL greater than 30 dB",
+    "location": "Medical Necessity",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+    "source_id": "hyperbaric_oxygen|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "idiopathic sudden sensorineural hearing loss (ISSHL) within four weeks of symptom onset",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "All other indications not specified under §270.4(A) are not covered under the Medicare program.",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Idiopathic sudden sensorineural hearing loss",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Medicare does not cover this procedure, but Aetna, Cigna, UnitedHealthcare do. Compare claim volumes and confirm the commercial criteria were documented.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F006"
+ },
+ {
+  "kind": "conflict",
+  "topic": "hyperbaric_oxygen",
+  "field": "indication",
+  "title": "HBOT for central retinal artery occlusion (all): covered by Aetna, Cigna, UnitedHealthcare; not covered or unproven at Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Central retinal artery occlusion (CRAO), acute treatment",
+    "location": "Medical Necessity",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+    "source_id": "hyperbaric_oxygen|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "central retinal artery occlusion",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "All other indications not specified under §270.4(A) are not covered under the Medicare program.",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Central retinal artery occlusion",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Medicare does not cover this procedure, but Aetna, Cigna, UnitedHealthcare do. Compare claim volumes and confirm the commercial criteria were documented.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F007"
+ },
+ {
+  "kind": "conflict",
+  "topic": "hyperbaric_oxygen",
+  "field": "indication",
+  "title": "HBOT for intracranial abscess (all): covered by Aetna, Cigna, UnitedHealthcare; not covered or unproven at Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Intracranial abscess (includes cerebral abscess, subdural empyema, and epidural empyema)",
+    "location": "Medical Necessity",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+    "source_id": "hyperbaric_oxygen|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "intracranial abscess",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "All other indications not specified under §270.4(A) are not covered under the Medicare program.",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Intracranial abscess",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Medicare does not cover this procedure, but Aetna, Cigna, UnitedHealthcare do. Compare claim volumes and confirm the commercial criteria were documented.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F008"
+ },
+ {
+  "kind": "conflict",
+  "topic": "hyperbaric_oxygen",
+  "field": "indication",
+  "title": "HBOT for avascular necrosis (all): covered by Aetna, Cigna, UnitedHealthcare; not covered or unproven at Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Avascular necrosis - Treatment schemes vary according to disease stage",
+    "location": "Medical Necessity",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+    "source_id": "hyperbaric_oxygen|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "avascular necrosis",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "All other indications not specified under §270.4(A) are not covered under the Medicare program.",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Avascular necrosis (aseptic osteonecrosis)",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Medicare does not cover this procedure, but Aetna, Cigna, UnitedHealthcare do. Compare claim volumes and confirm the commercial criteria were documented.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F009"
+ },
+ {
+  "kind": "conflict",
+  "topic": "hyperbaric_oxygen",
+  "field": "indication",
+  "title": "HBOT for severe blood-loss anemia (all): covered by Aetna, Cigna, UnitedHealthcare; not covered or unproven at Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Severe blood loss anemia only when there is overwhelming blood loss and transfusion is impossible",
+    "location": "Medical Necessity",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+    "source_id": "hyperbaric_oxygen|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "exceptional blood loss when transfusion is not an option",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Exceptional blood loss anemia.",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Anemia, severe, when transfusion is refused, delayed, or unavailable",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Medicare does not cover this procedure, but Aetna, Cigna, UnitedHealthcare do. Compare claim volumes and confirm the commercial criteria were documented.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F010"
+ },
+ {
+  "kind": "conflict",
+  "topic": "hyperbaric_oxygen",
+  "field": "indication",
+  "title": "HBOT for actinomycosis (all): covered by Medicare; not covered or unproven at Aetna, Cigna, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Actinomycosis and other mycoses",
+    "location": "Experimental, Investigational, or Unproven",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+    "source_id": "hyperbaric_oxygen|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "is considered not medically necessary for ANY of the following conditions: actinomycosis",
+    "location": "page 3",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Medicare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Actinomycosis, only as an adjunct to conventional therapy when the disease process is refractory to antibiotics and surgical treatment",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Hyperbaric Oxygen Therapy is unproven and not medically necessary due to insufficient evidence of efficacy for treating and managing all other indications not listed as medically…",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "The same procedure is payable under one policy and not under another.",
+  "audit_check": "Pull paid claims for this procedure under Aetna, Cigna, UnitedHealthcare. Its policy does not cover it, so each paid claim is a lead to check for an approved exception or a coding issue.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F011"
+ },
+ {
+  "kind": "conflict",
+  "topic": "pay_telehealth",
+  "field": "audio_only_payable",
+  "title": "Audio-only telehealth payable: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "no",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "We don't pay for Synchronous Telemedicine Service Rendered Via Telephone or Other Real-Time Interactive Audio-Only Telecommunications System",
+    "location": "page 3",
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "conditional",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Interactive telecommunications system may also include two-way, real-time audio-only communication technology for any telehealth service furnished to a patient in their home",
+    "location": "410.78",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.78",
+    "source_id": "pay_telehealth|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "which are appropriate for reporting real-time, interactive audio-only Telehealth, when appended with modifier 93, and reported with POS 02 or 10",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf",
+    "source_id": "pay_telehealth|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Audio-only visits are payable under one policy and not under another, so paid audio-only claims (modifier 93 / FQ) are a direct overpayment lead at the payer that does not pay them.",
+  "audit_check": "At the payer that does not pay audio-only telehealth, pull paid claims carrying modifier 93 or FQ; each is a lead.",
+  "score": 81.2,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F012"
+ },
+ {
+  "kind": "conflict",
+  "topic": "bariatric_surgery",
+  "field": "adult_bmi_alone",
+  "title": "Adult BMI threshold without comorbidity: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": 40,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Body mass index (BMI) (see Appendix ) greater than or equal to 40 kg/m 2",
+    "location": "Medical Necessity > Roux-en-Y",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": 35,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "BMI (Body Mass Index) ≥35 kg/m2 (class 2 obesity)",
+    "location": "page 3",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Treatments for obesity alone remain non-covered.",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5",
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": 40,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Body Mass Index (BMI) of ≥ 40 kg/m2",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   }
+  ],
+  "why_it_matters": "A lower BMI threshold lets more members qualify, so the same surgery can be payable under one policy and not another.",
+  "audit_check": "At the stricter payers (Aetna, UnitedHealthcare, BMI 40+ without comorbidity), sample paid bariatric claims and check the documented BMI; claims approved with a BMI between 35 and 40 and no qualifying comorbidity are leads. At Cigna the lower threshold (35) is a policy difference to benchmark, not a claim error.",
+  "score": 73.1,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.9,
+   "confidence": 0.812
+  },
+  "id": "F013"
+ },
+ {
+  "kind": "conflict",
+  "topic": "pay_telehealth",
+  "field": "asynchronous_payable",
+  "title": "Asynchronous (store-and-forward) telehealth payable: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "no",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "We don't pay for asynchronous telemedicine services.",
+    "location": "page 3",
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "demo_only",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "For Federal telemedicine demonstration programs conducted in Alaska or Hawaii only, Medicare payment is permitted for telehealth when asynchronous store and forward technologies",
+    "location": "410.78",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.78",
+    "source_id": "pay_telehealth|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf",
+    "source_id": "pay_telehealth|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Store-and-forward services (modifier GQ) paid where the policy treats them as incidental would be overpayments.",
+  "audit_check": "At the payer that does not pay asynchronous telehealth, pull paid claims with modifier GQ.",
+  "score": 73.1,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.9,
+   "confidence": 0.812
+  },
+  "id": "F014"
+ },
+ {
+  "kind": "conflict",
+  "topic": "pay_telehealth",
+  "field": "originating_site_fee_payable",
+  "title": "Originating-site / transmission fee (Q3014, T1014) payable: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "no",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Charges for telehealth services or transmission fees aren't eligible for payment.",
+    "location": "page 4",
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "conditional",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "No originating site facility fee payment is made to an originating site described in",
+    "location": "414.65",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-414/subpart-B/section-414.65",
+    "source_id": "pay_telehealth|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "conditional",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Q3014 is not reimbursable when the Distant Site claim is reported with a POS 10",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf",
+    "source_id": "pay_telehealth|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Originating-site and transmission fees (Q3014, T1014) are paid conditionally by one payer and never by another.",
+  "audit_check": "Pull paid Q3014 / T1014 lines: at the payer that never pays them each is a lead; at the conditional payer, check for Q3014 paid alongside a POS 10 distant-site claim.",
+  "score": 73.1,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.9,
+   "confidence": 0.812
+  },
+  "id": "F015"
+ },
+ {
+  "kind": "conflict",
+  "topic": "transcatheter_aortic_valve",
+  "field": "symptoms_required",
+  "title": "Symptoms required for TAVR (severe aortic stenosis): payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "for persons with severe symptomatic calcified native aortic valve stenosis",
+    "location": "Medical Necessity > Transcatheter aortic valve implantation (TAVI)",
+    "url": "https://www.aetna.com/cpb/medical/data/800_899/0826.html",
+    "source_id": "transcatheter_aortic_valve|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "severe symptomatic calcified native aortic valve stenosis",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0501_coveragepositioncriteria_transcatheter_aortic_pulmonary_valve.pdf",
+    "source_id": "transcatheter_aortic_valve|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "no",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Asymptomatic severe AS under coverage with evidence development (CED)",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=355&ncdver=3",
+    "source_id": "transcatheter_aortic_valve|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Individual is symptomatic [New York Heart Association (NYHA) class II or greater] and symptoms are due to aortic",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcatheter-heart-valve-procedures.pdf",
+    "source_id": "transcatheter_aortic_valve|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Medicare covers TAVR for asymptomatic severe stenosis (in approved studies); commercial policies require symptoms, so paid asymptomatic TAVR is a commercial lead.",
+  "audit_check": "Pull paid TAVR claims (codes as listed in each policy) at payers that require symptoms and check the record for documented symptoms (NYHA class II or higher).",
+  "score": 73.1,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.9,
+   "confidence": 0.812
+  },
+  "id": "F016"
+ },
+ {
+  "kind": "conflict",
+  "topic": "pay_telehealth",
+  "field": "telehealth_modifier_required",
+  "title": "Telehealth modifier required for payment: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "When a provider reports modifier GT or 95, it certifies the patient received services via an audiovisual telecommunications system.",
+    "location": "page 3",
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "only_for_audio_only",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "The following modifiers must be appended to a claim for telehealth services furnished using two-way, real-time audio-only communication technology",
+    "location": "410.78",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.78",
+    "source_id": "pay_telehealth|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "no",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Modifiers 95, GT, GQ and G0 are not required to identify Telehealth services but are accepted as informational",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf",
+    "source_id": "pay_telehealth|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "If one payer pays only when GT/95 is appended and another treats modifiers as informational, the same claim can be paid under one rule and denied under the other.",
+  "audit_check": "At the payer that requires GT/95, check paid telehealth claims without one of those modifiers.",
+  "score": 65.0,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.8,
+   "confidence": 0.812
+  },
+  "id": "F017"
+ },
+ {
+  "kind": "conflict",
+  "topic": "pay_telehealth",
+  "field": "home_as_originating_site",
+  "title": "Patient home accepted as the telehealth originating site: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "limited",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "The home of an individual (only for purposes of treatment of a substance use disorder or a co-occurring mental health disorder",
+    "location": "410.78",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.78",
+    "source_id": "pay_telehealth|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "UnitedHealthcare recognizes home as an Originating Site for Telehealth services (no Telepresenter)",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf",
+    "source_id": "pay_telehealth|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Home telehealth (POS 10) is payable without limits under one rule and only for listed purposes under another.",
+  "audit_check": "Pull POS 10 telehealth claims and compare each payer's home rule with the diagnosis on the claim.",
+  "score": 65.0,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.8,
+   "confidence": 0.812
+  },
+  "id": "F018"
+ },
+ {
+  "kind": "conflict",
+  "topic": "cochlear_implants",
+  "field": "hearing_aid_trial",
+  "title": "Hearing-aid trial required before cochlear implant: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "30_days",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "must have completed a hearing aid trial of at least 30 days with aids worn full time (8 hours per day)",
+    "location": "Medical Necessity > Cochlear Implant",
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
+    "source_id": "cochlear_implants|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": "3_months",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Limited benefit from a three-month hearing aid trial",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=3",
+    "source_id": "cochlear_implants|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+    "source_id": "cochlear_implants|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Implants done after a 30-day trial meet one payer and not the payer requiring 3 months.",
+  "audit_check": "At the payer requiring 3 months, check paid implant claims for a documented 3-month hearing-aid trial.",
+  "score": 56.8,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.7,
+   "confidence": 0.812
+  },
+  "id": "F019"
+ },
+ {
+  "kind": "conflict",
+  "topic": "hyperbaric_oxygen",
+  "field": "hearing_loss_start_window",
+  "title": "Time after onset within which HBOT for sudden hearing loss must start: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "3_months",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "HBOT is initiated within 3 months after onset (up to 20 sessions)",
+    "location": "Medical Necessity",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+    "source_id": "hyperbaric_oxygen|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": "4_weeks",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "idiopathic sudden sensorineural hearing loss (ISSHL) within four weeks of symptom onset",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "HBOT started 4 weeks to 3 months after onset is payable under one policy and not the other.",
+  "audit_check": "For HBOT claims with a sudden hearing loss diagnosis, compare the first session date with the onset date against each payer's window.",
+  "score": 56.8,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.7,
+   "confidence": 0.812
+  },
+  "id": "F020"
+ },
+ {
+  "kind": "conflict",
+  "topic": "bariatric_surgery",
+  "field": "adult_bmi_with_comorbidity",
+  "title": "Adult BMI threshold with comorbidity: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": 35,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "BMI greater than or equal to 35 kg/m 2 (or greater than or equal to 32.5 kg/m 2 for persons of Asian ancestry) measured prior to preoperative preparatory program in conjunction…",
+    "location": "Medical Necessity > Roux-en-Y",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": 30,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "BMI (Body Mass Index) 30–34.9 kg/m2 (class 1 obesity)",
+    "location": "page 3",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": 35,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "have a body-mass index ≥ 35, have at least one co-morbidity related to obesity",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5",
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": 35,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "BMI of ≥ 35 to 39.9 kg/m2",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   }
+  ],
+  "why_it_matters": "A lower BMI threshold with a comorbidity widens who qualifies; claims approved under the looser rule may not meet the stricter one.",
+  "audit_check": "At the stricter payers (Aetna, Medicare, UnitedHealthcare, BMI 35+ with comorbidity), check paid bariatric claims for a documented BMI below 35; those are leads. At Cigna the lower threshold (30) is a policy difference to benchmark, not a claim error.",
+  "score": 41.7,
+  "score_breakdown": {
+   "size": 0.571,
+   "payment_relevance": 0.9,
+   "confidence": 0.812
+  },
+  "id": "F021"
+ },
+ {
+  "kind": "conflict",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Sleeve gastrectomy (adult): decisions differ (covered, local_discretion)",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "open or laparoscopic sleeve gastrectomy",
+    "location": "Medical Necessity > Roux-en-Y",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Sleeve gastrectomy as a stand-alone or",
+    "location": "page 3",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43843",
+     "43775"
+    ]
+   },
+   {
+    "payer": "Medicare",
+    "value": "local_discretion",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "may determine coverage of stand-alone laparoscopic sleeve gastrectomy (LSG)",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5",
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Sleeve gastrectomy (vertical sleeve gastrectomy)",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "Coverage is decided differently (e.g. left to local contractors).",
+  "audit_check": "Compare paid claims with the local contractor decision in force.",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F022"
+ },
+ {
+  "kind": "conflict",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Intragastric balloon (adult): decisions differ (not_covered, unproven)",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Intragastric balloon (e.g., the Obalon Balloon System",
+    "location": "Experimental, Investigational, or Unproven",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Intragastric balloon (e.g., Orbera",
+    "location": "page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43290",
+     "43999",
+     "0813T"
+    ]
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Gastric balloon for treatment of obesity.",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5",
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Intragastric balloon",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "Coverage is decided differently (e.g. left to local contractors).",
+  "audit_check": "Compare paid claims with the local contractor decision in force.",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F023"
+ },
+ {
+  "kind": "conflict",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Gastric electrical stimulation (adult): decisions differ (not_covered, unproven)",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Gastric electrical stimulation (GES) or gastric pacing",
+    "location": "page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43881",
+     "64590"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Gastric electrical stimulation with an implantable gastric stimulator",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "Coverage is decided differently (e.g. left to local contractors).",
+  "audit_check": "Compare paid claims with the local contractor decision in force.",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F024"
+ },
+ {
+  "kind": "conflict",
+  "topic": "hyperbaric_oxygen",
+  "field": "indication",
+  "title": "Topical oxygen for wounds (all): decisions differ (local_discretion, unproven)",
+  "sides": [
+   {
+    "payer": "Medicare",
+    "value": "local_discretion",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "may determine coverage of topical application of oxygen for chronic non-healing wounds",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Topical Oxygen Therapy is unproven and not medically necessary for the treatment of wounds or ulcers",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "Coverage is decided differently (e.g. left to local contractors).",
+  "audit_check": "Compare paid claims with the local contractor decision in force.",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F025"
+ },
+ {
+  "kind": "conflict",
+  "topic": "cochlear_implants",
+  "field": "min_pta_db_adult",
+  "title": "Minimum hearing loss (pure-tone average, dB) for adult cochlear implant: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": 60,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Member has a pure-tone average (PTA) greater than or equal to 60 dB HL",
+    "location": "Medical Necessity > Cochlear Implant",
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
+    "source_id": "cochlear_implants|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": 70,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Pure-tone average (PTA) of ≥70 decibels (dB) hearing loss (HL) in the ear(s) to be",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=3",
+    "source_id": "cochlear_implants|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+    "source_id": "cochlear_implants|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "A 10 dB difference in the hearing-loss floor decides whether an adult implant meets the policy.",
+  "audit_check": "At the stricter payer, check paid adult implant claims for a documented PTA at or above its floor.",
+  "score": 37.1,
+  "score_breakdown": {
+   "size": 0.571,
+   "payment_relevance": 0.8,
+   "confidence": 0.812
+  },
+  "id": "F026"
+ },
+ {
+  "kind": "conflict",
+  "topic": "pay_rebundling",
+  "field": "edit_update_frequency",
+  "title": "How often bundling edits are updated: payers differ",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "as_published",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "As changes to coding are published by nationally recognized coding entities, we will update our internal systems",
+    "location": "page 27",
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/health-care-professionals/office_manual_hcp.pdf",
+    "source_id": "pay_rebundling|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "quarterly",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Rebundling edits are updated quarterly.",
+    "location": "page 4",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Rebundling-Policy.pdf",
+    "source_id": "pay_rebundling|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Edits that lag code-set updates let new unbundled pairs pay until the next update.",
+  "audit_check": "Check claims with newly added codes paid between a code-set release and the next edit update.",
+  "score": 32.5,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.4,
+   "confidence": 0.812
+  },
+  "id": "F027"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Single-anastomosis duodenal switch (SADI-S) (adult): decided by Aetna, Cigna, UnitedHealthcare, not addressed by Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "open or laparoscopic single anastomosis duodenal-ileal switch (SADI-S)",
+    "location": "Medical Necessity > Roux-en-Y",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Single-anastomosis duodenal-ileal bypass with Sleeve gastrectomy (SADI-S)",
+    "location": "page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43999",
+     "43659"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Single-anastomosis duodenal switch (also known as duodenal switch with single anastomosis",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F028"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Vertical banded gastroplasty (adult): decided by Aetna, Cigna, Medicare, not addressed by UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Open or laparoscopic vertical banded gastroplasty (VBG) is considered medically necessary for members who meet the selection criteria for obesity surgery and who are at increased…",
+    "location": "Vertical Banded Gastroplasty",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Vertical band gastroplasty",
+    "location": "page 3",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43842",
+     "43659"
+    ]
+   },
+   {
+    "payer": "Medicare",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Open and laparoscopic vertical banded gastroplasty;",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5",
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F029"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Transoral outlet reduction (adult): decided by Aetna, Cigna, UnitedHealthcare, not addressed by Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Endoscopic outlet reduction (transoral outlet reduction (TORe)) for treatment of weight gain after Roux-en-Y gastric bypass",
+    "location": "Experimental, Investigational, or Unproven",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Transoral Outlet Reduction (TORe)",
+    "location": "page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43289",
+     "43499",
+     "C9785"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Transoral outlet reduction (TORe)",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F030"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Sleeve gastrectomy (adolescent): decided by Aetna, Cigna, not addressed by Medicare, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "For adolescents who have completed bone growth (generally age of 13 in girls and age of 15 in boys), presence of obesity with BMI exceeding 40",
+    "location": "Medical Necessity > Roux-en-Y",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Bariatric surgery for the treatment of morbid obesity in an adolescent (age 11–17 years) is considered medically necessary using a covered procedure",
+    "location": "page 6",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F031"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Endoscopic sleeve gastroplasty (adult): decided by Cigna, UnitedHealthcare, not addressed by Aetna, Medicare",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Endoscopic sleeve gastroplasty 43889",
+    "location": "page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43889"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Endoscopic sleeve gastroplasty (includes OverStitch)",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F032"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Gastric electrical stimulation (adult): decided by Cigna, UnitedHealthcare, not addressed by Aetna, Medicare",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Gastric electrical stimulation (GES) or gastric pacing",
+    "location": "page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43881",
+     "64590"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Gastric electrical stimulation with an implantable gastric stimulator",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F033"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "One-anastomosis (mini) gastric bypass (adult): decided by Cigna, UnitedHealthcare, not addressed by Aetna, Medicare",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Mini-gastric bypass/ One Anastomosis Gastric Bypass",
+    "location": "page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "43659",
+     "43843"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Mini-gastric bypass/laparoscopic mini-gastric bypass/one-anastomosis gastric bypass",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F034"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "indication",
+  "title": "Vagus nerve blocking (adult): decided by Cigna, UnitedHealthcare, not addressed by Aetna, Medicare",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Vagus nerve blocking (e.g., Maestro",
+    "location": "page 5",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": [
+     "64999"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Vagus nerve blocking (VBLOC",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F035"
+ },
+ {
+  "kind": "gap",
+  "topic": "cochlear_implants",
+  "field": "indication",
+  "title": "Hybrid cochlear implant (adult): decided by Aetna, Cigna, UnitedHealthcare, not addressed by Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Aetna considers FDA-approved hybrid cochlear implants (e.g., the Nucleus Hybrid L24 Cochlear Implant System) medically necessary for individuals 18 years of age and older",
+    "location": "Hybrid Cochlear Implants",
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
+    "source_id": "cochlear_implants|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "considered medically necessary for individuals 18 years of age or older who have",
+    "location": "page 3",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Hybrid cochlear implantation is proven and medically necessary under certain circumstances for Sensorineural",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+    "source_id": "cochlear_implants|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F036"
+ },
+ {
+  "kind": "gap",
+  "topic": "cochlear_implants",
+  "field": "indication",
+  "title": "Cochlear implant for tinnitus without qualifying hearing loss (adult): decided by Cigna, not addressed by Aetna, Medicare, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": "not_covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "is considered not medically necessary.",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F037"
+ },
+ {
+  "kind": "gap",
+  "topic": "hyperbaric_oxygen",
+  "field": "indication",
+  "title": "Topical oxygen for wounds (all): decided by Medicare, UnitedHealthcare, not addressed by Aetna, Cigna",
+  "sides": [
+   {
+    "payer": "Medicare",
+    "value": "local_discretion",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "may determine coverage of topical application of oxygen for chronic non-healing wounds",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Topical Oxygen Therapy is unproven and not medically necessary for the treatment of wounds or ulcers",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F038"
+ },
+ {
+  "kind": "gap",
+  "topic": "transcatheter_aortic_valve",
+  "field": "indication",
+  "title": "Aortic valve-in-valve TAVR (adult): decided by Aetna, Cigna, UnitedHealthcare, not addressed by Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "for valve-in-valve replacement for persons with a degenerated bioprosthetic aortic valve",
+    "location": "Medical Necessity > Transcatheter aortic valve implantation (TAVI)",
+    "url": "https://www.aetna.com/cpb/medical/data/800_899/0826.html",
+    "source_id": "transcatheter_aortic_valve|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Valve-in-valve transcatheter aortic valve implantation using a U.S. Food and Drug",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0501_coveragepositioncriteria_transcatheter_aortic_pulmonary_valve.pdf",
+    "source_id": "transcatheter_aortic_valve|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Transcatheter valve-in-valve replacement within a failed bioprosthetic aortic valve is proven and medically",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcatheter-heart-valve-procedures.pdf",
+    "source_id": "transcatheter_aortic_valve|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F039"
+ },
+ {
+  "kind": "gap",
+  "topic": "transcatheter_aortic_valve",
+  "field": "indication",
+  "title": "TAVR for bicuspid aortic stenosis (adult): decided by Aetna, not addressed by Cigna, Medicare, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "and for all other indications (e.g., bicuspid aortic stenosis, native aortic valve regurgitation, and porcelain aorta)",
+    "location": "Experimental, Investigational, or Unproven",
+    "url": "https://www.aetna.com/cpb/medical/data/800_899/0826.html",
+    "source_id": "transcatheter_aortic_valve|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F040"
+ },
+ {
+  "kind": "gap",
+  "topic": "transcatheter_aortic_valve",
+  "field": "indication",
+  "title": "TAVR for native aortic regurgitation (adult): decided by Aetna, not addressed by Cigna, Medicare, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "and for all other indications (e.g., bicuspid aortic stenosis, native aortic valve regurgitation, and porcelain aorta)",
+    "location": "Experimental, Investigational, or Unproven",
+    "url": "https://www.aetna.com/cpb/medical/data/800_899/0826.html",
+    "source_id": "transcatheter_aortic_valve|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F041"
+ },
+ {
+  "kind": "gap",
+  "topic": "transcatheter_aortic_valve",
+  "field": "indication",
+  "title": "Cerebral embolic protection device during TAVR (adult): decided by Aetna, UnitedHealthcare, not addressed by Cigna, Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Use of embolic protection devices during TAVI;",
+    "location": "Experimental, Investigational, or Unproven",
+    "url": "https://www.aetna.com/cpb/medical/data/800_899/0826.html",
+    "source_id": "transcatheter_aortic_valve|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "unproven",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Cerebral protection devices (e.g., SENTINEL",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcatheter-heart-valve-procedures.pdf",
+    "source_id": "transcatheter_aortic_valve|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F042"
+ },
+ {
+  "kind": "gap",
+  "topic": "transcatheter_aortic_valve",
+  "field": "indication",
+  "title": "TAVR for asymptomatic severe aortic stenosis (adult): decided by Medicare, not addressed by Aetna, Cigna, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Medicare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Asymptomatic severe AS under coverage with evidence development (CED)",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=355&ncdver=3",
+    "source_id": "transcatheter_aortic_valve|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    },
+    "codes": []
+   }
+  ],
+  "why_it_matters": "A procedure one payer decides on is not mentioned by another. Not stated is not the same as covered.",
+  "audit_check": "Check how the silent payer handled claims for this procedure (other policies, unlisted-code review).",
+  "score": 40.6,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 1.0,
+   "confidence": 0.812
+  },
+  "id": "F043"
+ },
+ {
+  "kind": "gap",
+  "topic": "breast_reduction",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Aetna vs UnitedHealthcare (18 only at Aetna, 0 only at UnitedHealthcare)",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": [
+     "19318",
+     "15877",
+     "19300",
+     "19303",
+     "77402",
+     "77417",
+     "17360",
+     "19301",
+     "19316",
+     "77065",
+     "77067",
+     "96567",
+     "96573",
+     "98925",
+     "98929",
+     "98940",
+     "98943",
+     "99450",
+     "S9449"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "section: Breast Reduction Surgery and Gynecomastia Surgery > Applicable CPT / HCPCS / ICD-10 Codes > CPT codes covered if selection criteria are met :, section: Breast Reduction Surgery and Gynecomastia Surgery > Applicable CPT / HCPCS / ICD-10 Codes > CPT codes not covered for indications listed in the CPB :, section: Breast Reduction Surgery and Gynecomastia Surgery > Applicable CPT / HCPCS / ICD-10 Codes > Other CPT codes related to the CPB :, section: Breast Reduction Surgery and Gynecomastia Surgery > Applicable CPT / HCPCS / ICD-10 Codes > Other HCPCS codes related to the CPB :, section: Breast Reduction Surgery and Gynecomastia Surgery > Applicable CPT / HCPCS / ICD-10 Codes > ICD-10 codes covered if selection criteria are met :",
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0017.html",
+    "source_id": "breast_reduction|Aetna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "15877",
+     "17360",
+     "19300",
+     "19301",
+     "19303",
+     "19316",
+     "77065",
+     "77067",
+     "77402",
+     "77417",
+     "96567",
+     "96573",
+     "98925",
+     "98929",
+     "98940",
+     "98943",
+     "99450",
+     "S9449"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "19318"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-reduction-surgery.pdf",
+    "source_id": "breast_reduction|UnitedHealthcare|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": []
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 40.2,
+  "score_breakdown": {
+   "size": 0.947,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F044"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "adolescent_coverage",
+  "title": "Adolescent coverage: stated by Aetna, Cigna, UnitedHealthcare, not stated by Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "For adolescents who have completed bone growth (generally age of 13 in girls and age of 15 in boys), presence of obesity with BMI exceeding 40",
+    "location": "Medical Necessity > Roux-en-Y",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Bariatric surgery for the treatment of morbid obesity in an adolescent (age 11–17 years) is considered medically necessary",
+    "location": "page 6",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5",
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "covered",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "In adolescents aged 12 to 17 years, the bariatric surgical procedures identified above are proven and medically necessary",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   }
+  ],
+  "why_it_matters": "Different age rules decide whether surgery for 11-17 year olds is payable. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 40.0,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.8,
+   "confidence": 1.0
+  },
+  "id": "F045"
+ },
+ {
+  "kind": "gap",
+  "topic": "breast_reduction",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Cigna vs UnitedHealthcare (8 only at Cigna, 0 only at UnitedHealthcare)",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": [
+     "19316",
+     "19318",
+     "15771",
+     "15772",
+     "15777",
+     "15839",
+     "19325",
+     "19355",
+     "15877"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 3, page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0152_coveragepositioncriteria_reduction_mammoplasty_for_macromastia.pdf",
+    "source_id": "breast_reduction|Cigna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "15771",
+     "15772",
+     "15777",
+     "15839",
+     "15877",
+     "19316",
+     "19325",
+     "19355"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "19318"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-reduction-surgery.pdf",
+    "source_id": "breast_reduction|UnitedHealthcare|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": []
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 37.8,
+  "score_breakdown": {
+   "size": 0.889,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F046"
+ },
+ {
+  "kind": "gap",
+  "topic": "breast_reduction",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Aetna vs Cigna (16 only at Aetna, 6 only at Cigna)",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": [
+     "19318",
+     "15877",
+     "19300",
+     "19303",
+     "77402",
+     "77417",
+     "17360",
+     "19301",
+     "19316",
+     "77065",
+     "77067",
+     "96567",
+     "96573",
+     "98925",
+     "98929",
+     "98940",
+     "98943",
+     "99450",
+     "S9449"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "section: Breast Reduction Surgery and Gynecomastia Surgery > Applicable CPT / HCPCS / ICD-10 Codes > CPT codes covered if selection criteria are met :, section: Breast Reduction Surgery and Gynecomastia Surgery > Applicable CPT / HCPCS / ICD-10 Codes > CPT codes not covered for indications listed in the CPB :, section: Breast Reduction Surgery and Gynecomastia Surgery > Applicable CPT / HCPCS / ICD-10 Codes > Other CPT codes related to the CPB :, section: Breast Reduction Surgery and Gynecomastia Surgery > Applicable CPT / HCPCS / ICD-10 Codes > Other HCPCS codes related to the CPB :, section: Breast Reduction Surgery and Gynecomastia Surgery > Applicable CPT / HCPCS / ICD-10 Codes > ICD-10 codes covered if selection criteria are met :",
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0017.html",
+    "source_id": "breast_reduction|Aetna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "17360",
+     "19300",
+     "19301",
+     "19303",
+     "77065",
+     "77067",
+     "77402",
+     "77417",
+     "96567",
+     "96573",
+     "98925",
+     "98929",
+     "98940",
+     "98943",
+     "99450",
+     "S9449"
+    ]
+   },
+   {
+    "payer": "Cigna",
+    "value": [
+     "19316",
+     "19318",
+     "15771",
+     "15772",
+     "15777",
+     "15839",
+     "19325",
+     "19355",
+     "15877"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 3, page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0152_coveragepositioncriteria_reduction_mammoplasty_for_macromastia.pdf",
+    "source_id": "breast_reduction|Cigna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "15771",
+     "15772",
+     "15777",
+     "15839",
+     "19325",
+     "19355"
+    ]
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 37.4,
+  "score_breakdown": {
+   "size": 0.88,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F047"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_rebundling",
+  "field": "bypass_modifiers",
+  "title": "Modifiers that can bypass bundling edits: stated by UnitedHealthcare, not stated by Aetna",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/health-care-professionals/office_manual_hcp.pdf",
+    "source_id": "pay_rebundling|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "25",
+     "50",
+     "57",
+     "58",
+     "59",
+     "78",
+     "79",
+     "91",
+     "E1",
+     "E2",
+     "E3",
+     "E4",
+     "LC",
+     "LD",
+     "LM",
+     "LT",
+     "RC",
+     "RI",
+     "RT",
+     "TA",
+     "T1",
+     "T2",
+     "T3",
+     "T4",
+     "T5",
+     "T6",
+     "T7",
+     "T8",
+     "T9",
+     "FA",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6",
+     "F7",
+     "F8",
+     "F9",
+     "XE",
+     "XP",
+     "XS",
+     "XU"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "UnitedHealthcare recognizes the following designated modifiers under this reimbursement policy:",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Rebundling-Policy.pdf",
+    "source_id": "pay_rebundling|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Modifiers decide whether a bundled pair is paid twice; a payer with no published modifier list cannot be checked for modifier misuse. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 36.5,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.9,
+   "confidence": 0.812
+  },
+  "id": "F048"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_rebundling",
+  "field": "modifier_25_rule",
+  "title": "Modifier 25 rule: stated by UnitedHealthcare, not stated by Aetna",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/health-care-professionals/office_manual_hcp.pdf",
+    "source_id": "pay_rebundling|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "Only for a significant, separately identifiable E/M service; E/M is included in many medicine-section codes.",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Modifier 25 should only be used to report a significant and separately identifiable E/M service",
+    "location": "page 5",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Rebundling-Policy.pdf",
+    "source_id": "pay_rebundling|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Modifier 25 on an E/M billed with a procedure is a classic overpayment area; a payer with no public rule is harder to audit. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 36.5,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.9,
+   "confidence": 0.812
+  },
+  "id": "F049"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_telehealth",
+  "field": "asynchronous_payable",
+  "title": "Asynchronous (store-and-forward) telehealth payable: stated by Aetna, Medicare, not stated by UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "no",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "We don't pay for asynchronous telemedicine services.",
+    "location": "page 3",
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "demo_only",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "For Federal telemedicine demonstration programs conducted in Alaska or Hawaii only, Medicare payment is permitted for telehealth when asynchronous store and forward technologies",
+    "location": "410.78",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.78",
+    "source_id": "pay_telehealth|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf",
+    "source_id": "pay_telehealth|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Store-and-forward services (modifier GQ) paid where the policy treats them as incidental would be overpayments. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 36.5,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.9,
+   "confidence": 0.812
+  },
+  "id": "F050"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_telehealth",
+  "field": "place_of_service_codes",
+  "title": "Telehealth place-of-service codes: stated by UnitedHealthcare, not stated by Aetna, Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.78",
+    "source_id": "pay_telehealth|Medicare|baseline",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "02",
+     "10"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "reported with either place of service POS 02 or 10",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf",
+    "source_id": "pay_telehealth|UnitedHealthcare|payment",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0,
+     "codes": 1.0
+    }
+   }
+  ],
+  "why_it_matters": "Place-of-service codes drive the facility vs non-facility rate for telehealth visits. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 35.0,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.7,
+   "confidence": 1.0
+  },
+  "id": "F051"
+ },
+ {
+  "kind": "gap",
+  "topic": "cochlear_implants",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Cigna vs UnitedHealthcare (1 only at Cigna, 8 only at UnitedHealthcare)",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": [
+     "69930",
+     "L8614",
+     "L8699"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 3, page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "L8699"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "69930",
+     "L8614",
+     "L8615",
+     "L8616",
+     "L8617",
+     "L8618",
+     "L8619",
+     "L8627",
+     "L8628",
+     "V5273"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+    "source_id": "cochlear_implants|UnitedHealthcare|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "L8615",
+     "L8616",
+     "L8617",
+     "L8618",
+     "L8619",
+     "L8627",
+     "L8628",
+     "V5273"
+    ]
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 34.8,
+  "score_breakdown": {
+   "size": 0.818,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F052"
+ },
+ {
+  "kind": "gap",
+  "topic": "cochlear_implants",
+  "field": "min_pta_db_adult",
+  "title": "Minimum hearing loss (pure-tone average, dB) for adult cochlear implant: stated by Aetna, Cigna, not stated by Medicare, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": 60,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Member has a pure-tone average (PTA) greater than or equal to 60 dB HL",
+    "location": "Medical Necessity > Cochlear Implant",
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
+    "source_id": "cochlear_implants|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": 70,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Pure-tone average (PTA) of ≥70 decibels (dB) hearing loss (HL) in the ear(s) to be",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=3",
+    "source_id": "cochlear_implants|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+    "source_id": "cochlear_implants|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "A 10 dB difference in the hearing-loss floor decides whether an adult implant meets the policy. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 32.5,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.8,
+   "confidence": 0.812
+  },
+  "id": "F053"
+ },
+ {
+  "kind": "gap",
+  "topic": "cochlear_implants",
+  "field": "sentence_score_max_pct",
+  "title": "Maximum aided sentence-recognition score (%) to qualify: stated by Aetna, Cigna, Medicare, not stated by UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": 60,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "test scores of less than or equal to 60% correct in the best-aided listening condition",
+    "location": "Medical Necessity > Cochlear Implant",
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
+    "source_id": "cochlear_implants|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": 60,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Aided speech perception testing scores of ≤60% on open-set sentence",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": 60,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "test scores of less than or equal to 60% correct in the best-aided listening condition",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=3",
+    "source_id": "cochlear_implants|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+    "source_id": "cochlear_implants|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "The test-score ceiling decides who has limited benefit from hearing aids. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 32.5,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.8,
+   "confidence": 0.812
+  },
+  "id": "F054"
+ },
+ {
+  "kind": "gap",
+  "topic": "hyperbaric_oxygen",
+  "field": "diabetic_wound_max_sessions",
+  "title": "Maximum HBOT sessions for diabetic wounds: stated by Aetna, not stated by Cigna, Medicare, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": 60,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "no more than 60 sessions are usually considered medically necessary",
+    "location": "Medical Necessity",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+    "source_id": "hyperbaric_oxygen|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "A session cap is a unit limit: sessions paid beyond it are a lead. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 32.5,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.8,
+   "confidence": 0.812
+  },
+  "id": "F055"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_telehealth",
+  "field": "home_as_originating_site",
+  "title": "Patient home accepted as the telehealth originating site: stated by Medicare, UnitedHealthcare, not stated by Aetna",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "limited",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "The home of an individual (only for purposes of treatment of a substance use disorder or a co-occurring mental health disorder",
+    "location": "410.78",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.78",
+    "source_id": "pay_telehealth|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "UnitedHealthcare recognizes home as an Originating Site for Telehealth services (no Telepresenter)",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf",
+    "source_id": "pay_telehealth|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Home telehealth (POS 10) is payable without limits under one rule and only for listed purposes under another. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 32.5,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.8,
+   "confidence": 0.812
+  },
+  "id": "F056"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_telehealth",
+  "field": "mental_health_in_person_visit_required",
+  "title": "In-person visit required for home mental-health telehealth: stated by Medicare, not stated by Aetna, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "yes_within_6_months",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "within 6 months prior to the initial telehealth service and within 6 months of any subsequent telehealth service.",
+    "location": "410.78",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.78",
+    "source_id": "pay_telehealth|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf",
+    "source_id": "pay_telehealth|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Medicare pays home mental-health telehealth only after a recent in-person visit; a commercial payer that is silent may be paying claims Medicare would deny. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 32.5,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.8,
+   "confidence": 0.812
+  },
+  "id": "F057"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Aetna vs UnitedHealthcare (46 only at Aetna, 8 only at UnitedHealthcare)",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": [
+     "43644",
+     "43645",
+     "43770",
+     "43771",
+     "43772",
+     "43773",
+     "43774",
+     "43775",
+     "43842",
+     "43843",
+     "43845",
+     "43846",
+     "43847",
+     "43848",
+     "43886",
+     "43887",
+     "43888",
+     "44202",
+     "15876",
+     "15879",
+     "43620",
+     "43621",
+     "43622",
+     "43631",
+     "43632",
+     "43633",
+     "43634",
+     "43635",
+     "43889",
+     "47000",
+     "47001",
+     "47100",
+     "49255",
+     "86140",
+     "86141",
+     "43280",
+     "43281",
+     "43282",
+     "43327",
+     "43328",
+     "43332",
+     "43333",
+     "43334",
+     "43335",
+     "43336",
+     "43337",
+     "43659",
+     "43800",
+     "43999",
+     "47562",
+     "47620",
+     "49324",
+     "49326",
+     "49621",
+     "74240",
+     "74246",
+     "C9785",
+     "J0585",
+     "S2083",
+     "S9449",
+     "S9451",
+     "S9452",
+     "43236",
+     "43253",
+     "0813T",
+     "43290",
+     "43291",
+     "43284"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > CPT codes covered if selection criteria are met :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > Sleeve gastrectomy with SIPS, Laparoscopic single-anastomosis duodeno-ileal bypa, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > Other CPT codes related to the CPB :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > HCPCS codes not covered for indications listed in the CPB :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > Other HCPCS codes related to the CPB :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > ICD-10 codes covered if selection criteria are met :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > ICD-10 codes not covered for indications listed in the CPB :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > CPT codes not covered for indications listed in the CPB :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > ICD-10 codes not covered for indications listed in the CPB (not all-inclusive) :",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "15876",
+     "15879",
+     "43236",
+     "43253",
+     "43280",
+     "43281",
+     "43282",
+     "43284",
+     "43327",
+     "43328",
+     "43332",
+     "43333",
+     "43334",
+     "43335",
+     "43336",
+     "43337",
+     "43620",
+     "43621",
+     "43622",
+     "43631",
+     "43632",
+     "43633",
+     "43634",
+     "43635",
+     "43800",
+     "43842",
+     "44202",
+     "47000",
+     "47001",
+     "47100",
+     "47562",
+     "47620",
+     "49255",
+     "49324",
+     "49326",
+     "49621",
+     "74240",
+     "74246",
+     "86140",
+     "86141"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "43775",
+     "0813T",
+     "43290",
+     "43291",
+     "43644",
+     "43645",
+     "43647",
+     "43648",
+     "43659",
+     "43770",
+     "43771",
+     "43772",
+     "43773",
+     "43774",
+     "43843",
+     "43845",
+     "43846",
+     "43847",
+     "43848",
+     "43860",
+     "43865",
+     "43881",
+     "43886",
+     "43887",
+     "43888",
+     "43889",
+     "43999",
+     "64590",
+     "64595",
+     "64999"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 4, page 5, page 6",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "43647",
+     "43648",
+     "43860",
+     "43865",
+     "43881",
+     "64590",
+     "64595",
+     "64999"
+    ]
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 30.2,
+  "score_breakdown": {
+   "size": 0.711,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F058"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "adult_min_age",
+  "title": "Minimum age for adult criteria: stated by Aetna, Cigna, UnitedHealthcare, not stated by Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": 18,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "For adults aged 18 years or older, presence of persistent severe obesity",
+    "location": "Medical Necessity > Roux-en-Y",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": 18,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Bariatric surgery for the treatment of obesity in an adult (age ≥ 18 years)",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5",
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": 18,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "In adults aged 18 years or older, bariatric surgery using one of the procedures identified above",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   }
+  ],
+  "why_it_matters": "Age limits decide which criteria set applies. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 30.0,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.6,
+   "confidence": 1.0
+  },
+  "id": "F059"
+ },
+ {
+  "kind": "stale",
+  "topic": "pay_telehealth",
+  "field": "next_review_date",
+  "title": "Aetna policy is past its own next-review date (2022-06)",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "2022-06",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Next Review June, 2022",
+    "location": "page 1",
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   }
+  ],
+  "why_it_matters": "A policy past its next-review date may no longer match the rules used to pay claims.",
+  "audit_check": "Confirm which version was in force on the claim dates before using this policy as an audit baseline.",
+  "score": 30.0,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.3,
+   "confidence": 1.0
+  },
+  "id": "F060"
+ },
+ {
+  "kind": "stale",
+  "topic": "transcatheter_aortic_valve",
+  "field": "next_review_date",
+  "title": "Cigna policy is past its own next-review date (2026-11-15)",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": "2026-11-15",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Next Review Date .. 11/15/2026",
+    "location": "page 1",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0501_coveragepositioncriteria_transcatheter_aortic_pulmonary_valve.pdf",
+    "source_id": "transcatheter_aortic_valve|Cigna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   }
+  ],
+  "why_it_matters": "A policy past its next-review date may no longer match the rules used to pay claims.",
+  "audit_check": "Confirm which version was in force on the claim dates before using this policy as an audit baseline.",
+  "score": 30.0,
+  "score_breakdown": {
+   "size": 1.0,
+   "payment_relevance": 0.3,
+   "confidence": 1.0
+  },
+  "id": "F061"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Aetna vs Cigna (42 only at Aetna, 14 only at Cigna)",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": [
+     "43644",
+     "43645",
+     "43770",
+     "43771",
+     "43772",
+     "43773",
+     "43774",
+     "43775",
+     "43842",
+     "43843",
+     "43845",
+     "43846",
+     "43847",
+     "43848",
+     "43886",
+     "43887",
+     "43888",
+     "44202",
+     "15876",
+     "15879",
+     "43620",
+     "43621",
+     "43622",
+     "43631",
+     "43632",
+     "43633",
+     "43634",
+     "43635",
+     "43889",
+     "47000",
+     "47001",
+     "47100",
+     "49255",
+     "86140",
+     "86141",
+     "43280",
+     "43281",
+     "43282",
+     "43327",
+     "43328",
+     "43332",
+     "43333",
+     "43334",
+     "43335",
+     "43336",
+     "43337",
+     "43659",
+     "43800",
+     "43999",
+     "47562",
+     "47620",
+     "49324",
+     "49326",
+     "49621",
+     "74240",
+     "74246",
+     "C9785",
+     "J0585",
+     "S2083",
+     "S9449",
+     "S9451",
+     "S9452",
+     "43236",
+     "43253",
+     "0813T",
+     "43290",
+     "43291",
+     "43284"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > CPT codes covered if selection criteria are met :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > Sleeve gastrectomy with SIPS, Laparoscopic single-anastomosis duodeno-ileal bypa, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > Other CPT codes related to the CPB :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > HCPCS codes not covered for indications listed in the CPB :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > Other HCPCS codes related to the CPB :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > ICD-10 codes covered if selection criteria are met :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > ICD-10 codes not covered for indications listed in the CPB :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > CPT codes not covered for indications listed in the CPB :, section: Obesity Surgery > Applicable CPT / HCPCS / ICD-10 Codes > ICD-10 codes not covered for indications listed in the CPB (not all-inclusive) :",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "15876",
+     "15879",
+     "43236",
+     "43253",
+     "43280",
+     "43281",
+     "43282",
+     "43284",
+     "43291",
+     "43327",
+     "43328",
+     "43332",
+     "43333",
+     "43334",
+     "43335",
+     "43336",
+     "43337",
+     "43620",
+     "43621",
+     "43622",
+     "43635",
+     "43800",
+     "43887",
+     "44202",
+     "47000",
+     "47001",
+     "47100",
+     "47562",
+     "47620",
+     "49255",
+     "49324",
+     "49326",
+     "49621",
+     "74240",
+     "74246",
+     "86140",
+     "86141",
+     "J0585",
+     "S2083",
+     "S9449"
+    ]
+   },
+   {
+    "payer": "Cigna",
+    "value": [
+     "43633",
+     "43644",
+     "43645",
+     "43659",
+     "43770",
+     "43775",
+     "43842",
+     "43843",
+     "43845",
+     "43846",
+     "43847",
+     "43889",
+     "43999",
+     "44799",
+     "43881",
+     "64553",
+     "64568",
+     "64590",
+     "0908T",
+     "43289",
+     "43290",
+     "43499",
+     "44238",
+     "64999",
+     "0813T",
+     "43771",
+     "43772",
+     "43773",
+     "43774",
+     "C9785",
+     "43848",
+     "43860",
+     "43865",
+     "43886",
+     "43888",
+     "43631",
+     "43632",
+     "43634",
+     "47379",
+     "43235"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 8, page 9, page 10, page 11, page 12, page 13",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "0908T",
+     "43235",
+     "43289",
+     "43499",
+     "43860",
+     "43865",
+     "43881",
+     "44238",
+     "44799",
+     "47379",
+     "64553",
+     "64568",
+     "64590",
+     "64999"
+    ]
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 29.0,
+  "score_breakdown": {
+   "size": 0.683,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F062"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "weight_loss_program_required",
+  "title": "Structured weight-loss program required before surgery: stated by Aetna, not stated by Cigna, Medicare, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Member has participated in an intensive multicomponent behavioral intervention designed to help participants achieve or maintain weight loss",
+    "location": "Medical Necessity > Roux-en-Y",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5",
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Documentation requirements are a frequent source of paid claims that lack support in the record. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 28.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.7,
+   "confidence": 0.812
+  },
+  "id": "F063"
+ },
+ {
+  "kind": "gap",
+  "topic": "cochlear_implants",
+  "field": "hearing_aid_trial",
+  "title": "Hearing-aid trial required before cochlear implant: stated by Aetna, Cigna, not stated by Medicare, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "30_days",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "must have completed a hearing aid trial of at least 30 days with aids worn full time (8 hours per day)",
+    "location": "Medical Necessity > Cochlear Implant",
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
+    "source_id": "cochlear_implants|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": "3_months",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Limited benefit from a three-month hearing aid trial",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=3",
+    "source_id": "cochlear_implants|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+    "source_id": "cochlear_implants|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Implants done after a 30-day trial meet one payer and not the payer requiring 3 months. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 28.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.7,
+   "confidence": 0.812
+  },
+  "id": "F064"
+ },
+ {
+  "kind": "gap",
+  "topic": "cochlear_implants",
+  "field": "pediatric_min_age_months",
+  "title": "Minimum age (months) for pediatric cochlear implant: stated by UnitedHealthcare, not stated by Aetna, Cigna, Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
+    "source_id": "cochlear_implants|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=3",
+    "source_id": "cochlear_implants|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": 6,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Sensorineural Hearing Loss in children ages 6 months or older",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+    "source_id": "cochlear_implants|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Implants in infants below the age floor are experimental under that policy. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 28.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.7,
+   "confidence": 0.812
+  },
+  "id": "F065"
+ },
+ {
+  "kind": "gap",
+  "topic": "epidural_steroid_injections",
+  "field": "prior_authorization",
+  "title": "Prior authorization stated in the policy: stated by Aetna, not stated by Cigna, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "required",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "back pain. Note : Precertification may be required for select",
+    "location": "section: Back Pain - Invasive Procedures > Policy > Scope of Policy",
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "source_id": "epidural_steroid_injections|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/eviCore_Guidelines-MSK_Services_Procedures.pdf",
+    "source_id": "epidural_steroid_injections|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/epidural-steroid-injections-spinal-pain.pdf",
+    "source_id": "epidural_steroid_injections|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Where prior authorization is required, paid claims without an authorization on file are review leads. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 28.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.7,
+   "confidence": 0.812
+  },
+  "id": "F066"
+ },
+ {
+  "kind": "gap",
+  "topic": "hyperbaric_oxygen",
+  "field": "hearing_loss_start_window",
+  "title": "Time after onset within which HBOT for sudden hearing loss must start: stated by Aetna, Cigna, not stated by Medicare, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "3_months",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "HBOT is initiated within 3 months after onset (up to 20 sessions)",
+    "location": "Medical Necessity",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0172.html",
+    "source_id": "hyperbaric_oxygen|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": "4_weeks",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "idiopathic sudden sensorineural hearing loss (ISSHL) within four weeks of symptom onset",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4",
+    "source_id": "hyperbaric_oxygen|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "HBOT started 4 weeks to 3 months after onset is payable under one policy and not the other. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 28.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.7,
+   "confidence": 0.812
+  },
+  "id": "F067"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_rebundling",
+  "field": "prior_authorization",
+  "title": "Prior authorization stated in the policy: stated by Aetna, not stated by UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "required",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "chart. We require prior authorization before we cover",
+    "location": "page 21",
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/health-care-professionals/office_manual_hcp.pdf",
+    "source_id": "pay_rebundling|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Rebundling-Policy.pdf",
+    "source_id": "pay_rebundling|UnitedHealthcare|payment",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   }
+  ],
+  "why_it_matters": "Where prior authorization is required, paid claims without an authorization on file are review leads. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 28.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.7,
+   "confidence": 0.812
+  },
+  "id": "F068"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_rebundling",
+  "field": "lab_modifier_76_payable",
+  "title": "Repeat lab billed with modifier 76 payable: stated by UnitedHealthcare, not stated by Aetna",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/health-care-professionals/office_manual_hcp.pdf",
+    "source_id": "pay_rebundling|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "no",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Separate consideration for reimbursement will not be given to laboratory codes reported with modifier 76.",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Rebundling-Policy.pdf",
+    "source_id": "pay_rebundling|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Repeat lab tests billed with modifier 76 are not paid separately by one payer. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 28.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.7,
+   "confidence": 0.812
+  },
+  "id": "F069"
+ },
+ {
+  "kind": "gap",
+  "topic": "transcatheter_aortic_valve",
+  "field": "min_ejection_fraction_pct",
+  "title": "Minimum ejection fraction for TAVR (%): stated by Aetna, Cigna, not stated by Medicare, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": 20,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "with an ejection fraction greater than 20%",
+    "location": "Medical Necessity > Transcatheter aortic valve implantation (TAVI)",
+    "url": "https://www.aetna.com/cpb/medical/data/800_899/0826.html",
+    "source_id": "transcatheter_aortic_valve|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": 20,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "ejection fraction > 20%",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0501_coveragepositioncriteria_transcatheter_aortic_pulmonary_valve.pdf",
+    "source_id": "transcatheter_aortic_valve|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=355&ncdver=3",
+    "source_id": "transcatheter_aortic_valve|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcatheter-heart-valve-procedures.pdf",
+    "source_id": "transcatheter_aortic_valve|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "TAVR with an ejection fraction of 20% or less does not meet the payers that set this floor. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 28.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.7,
+   "confidence": 0.812
+  },
+  "id": "F070"
+ },
+ {
+  "kind": "gap",
+  "topic": "negative_pressure_wound_therapy",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Cigna vs UnitedHealthcare (0 only at Cigna, 6 only at UnitedHealthcare)",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": [
+     "97607",
+     "97608",
+     "A9272"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 2, page 3",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0064_coveragepositioncriteria_negative_pressure_vac.pdf",
+    "source_id": "negative_pressure_wound_therapy|Cigna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "97605",
+     "97606",
+     "97607",
+     "97608",
+     "K0743",
+     "K0746",
+     "A6550",
+     "A9272",
+     "E2402"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/negative-pressure-wound-therapy.pdf",
+    "source_id": "negative_pressure_wound_therapy|UnitedHealthcare|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "97605",
+     "97606",
+     "A6550",
+     "E2402",
+     "K0743",
+     "K0746"
+    ]
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 28.3,
+  "score_breakdown": {
+   "size": 0.667,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F071"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "prior_failed_weight_loss_required",
+  "title": "Prior failed weight-loss attempt required: stated by Aetna, Cigna, Medicare, not stated by UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Member has attempted weight loss in the past without successful long-term weight reduction",
+    "location": "Medical Necessity > Roux-en-Y",
+    "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "source_id": "bariatric_surgery|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "documentation of failure of weight loss by medical management",
+    "location": "page 3",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "have been previously unsuccessful with medical treatment for obesity",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5",
+    "source_id": "bariatric_surgery|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "A required prior weight-loss attempt must be documented; if it is missing, the claim may not meet the policy. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 24.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.6,
+   "confidence": 0.812
+  },
+  "id": "F072"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_rebundling",
+  "field": "overpayment_notice_months",
+  "title": "Overpayment notice window (months): stated by Aetna, not stated by UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": 24,
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Aetna will notify the provider of overpayment typically within 24 months of the original payment",
+    "location": "page 28",
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/health-care-professionals/office_manual_hcp.pdf",
+    "source_id": "pay_rebundling|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Rebundling-Policy.pdf",
+    "source_id": "pay_rebundling|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "The window for recovering an overpayment limits how far back an audit can reach. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 24.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.6,
+   "confidence": 0.812
+  },
+  "id": "F073"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_rebundling",
+  "field": "informational_modifier_rule",
+  "title": "Informational modifiers (LT/RT) and bundling: stated by UnitedHealthcare, not stated by Aetna",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/health-care-professionals/office_manual_hcp.pdf",
+    "source_id": "pay_rebundling|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "LT/RT are informational and do not bypass bundling.",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "LT is an informational modifier and does not distinguish a distinct and separate anatomic location.",
+    "location": "page 4",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Rebundling-Policy.pdf",
+    "source_id": "pay_rebundling|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Claims that bypass bundling with LT/RT alone should have been bundled. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 24.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.6,
+   "confidence": 0.812
+  },
+  "id": "F074"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_rebundling",
+  "field": "documentation_required",
+  "title": "Documentation required: stated by Aetna, not stated by UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": "Itemized bills are compared with payment policies and Clinical Policy Bulletins.",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "redundant/unbundled charges",
+    "location": "page 36",
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/health-care-professionals/office_manual_hcp.pdf",
+    "source_id": "pay_rebundling|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Rebundling-Policy.pdf",
+    "source_id": "pay_rebundling|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Documentation rules are what an auditor checks the record against. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 24.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.6,
+   "confidence": 0.812
+  },
+  "id": "F075"
+ },
+ {
+  "kind": "gap",
+  "topic": "pay_telehealth",
+  "field": "documentation_required",
+  "title": "Documentation required: stated by Medicare, UnitedHealthcare, not stated by Aetna",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf",
+    "source_id": "pay_telehealth|Aetna|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "If the annual in-person visit is skipped, the reason must be documented in the medical record.",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "the practitioner documents the reason(s) for this decision in the patient's medical record",
+    "location": "410.78",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.78",
+    "source_id": "pay_telehealth|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "Document as for an in-person visit and record that the visit was by audio-video.",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "should be documented to the same extent as an in-person visit",
+    "location": "page 5",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf",
+    "source_id": "pay_telehealth|UnitedHealthcare|payment",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Documentation rules are what an auditor checks the record against. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 24.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.6,
+   "confidence": 0.812
+  },
+  "id": "F076"
+ },
+ {
+  "kind": "gap",
+  "topic": "transcatheter_aortic_valve",
+  "field": "heart_team_evaluation_required",
+  "title": "Heart-team / surgeon evaluation required: stated by Cigna, Medicare, UnitedHealthcare, not stated by Aetna",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/cpb/medical/data/800_899/0826.html",
+    "source_id": "transcatheter_aortic_valve|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "documentation of a heart team discussion including a cardiac surgeon, interventional",
+    "location": "page 2",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0501_coveragepositioncriteria_transcatheter_aortic_pulmonary_valve.pdf",
+    "source_id": "transcatheter_aortic_valve|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "An initial evaluation by the heart team",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=355&ncdver=3",
+    "source_id": "transcatheter_aortic_valve|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "An interventional cardiologist and an experienced cardiothoracic surgeon have determined that the procedure is",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcatheter-heart-valve-procedures.pdf",
+    "source_id": "transcatheter_aortic_valve|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "A missing heart-team evaluation means the claim does not meet the criteria where it is required. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 24.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.6,
+   "confidence": 0.812
+  },
+  "id": "F077"
+ },
+ {
+  "kind": "gap",
+  "topic": "transcatheter_aortic_valve",
+  "field": "in_person_operator_evaluation_required",
+  "title": "In-person evaluation by the TAVR operator required: stated by Medicare, not stated by Aetna, Cigna, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/cpb/medical/data/800_899/0826.html",
+    "source_id": "transcatheter_aortic_valve|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0501_coveragepositioncriteria_transcatheter_aortic_pulmonary_valve.pdf",
+    "source_id": "transcatheter_aortic_valve|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "An in-person evaluation by a heart team TAVR operator. This cannot be satisfied through a virtual encounter.",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=355&ncdver=3",
+    "source_id": "transcatheter_aortic_valve|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcatheter-heart-valve-procedures.pdf",
+    "source_id": "transcatheter_aortic_valve|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "Medicare does not accept a virtual operator evaluation; commercial policies are silent. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 24.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.6,
+   "confidence": 0.812
+  },
+  "id": "F078"
+ },
+ {
+  "kind": "gap",
+  "topic": "transcatheter_aortic_valve",
+  "field": "facility_volume_requirement",
+  "title": "Operator / hospital volume requirement: stated by Medicare, UnitedHealthcare, not stated by Aetna, Cigna",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/cpb/medical/data/800_899/0826.html",
+    "source_id": "transcatheter_aortic_valve|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0501_coveragepositioncriteria_transcatheter_aortic_pulmonary_valve.pdf",
+    "source_id": "transcatheter_aortic_valve|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "15 of which must be TAVR, every year",
+    "location": "field: indications_limitations",
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=355&ncdver=3",
+    "source_id": "transcatheter_aortic_valve|Medicare|baseline",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "yes",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Volume requirements consistent with the Centers for Medicare and Medicaid Services",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcatheter-heart-valve-procedures.pdf",
+    "source_id": "transcatheter_aortic_valve|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "TAVR at low-volume programs may not meet the volume criteria. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 24.4,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.6,
+   "confidence": 0.812
+  },
+  "id": "F079"
+ },
+ {
+  "kind": "gap",
+  "topic": "vagus_nerve_stimulation",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Cigna vs UnitedHealthcare (7 only at Cigna, 7 only at UnitedHealthcare)",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": [
+     "61886",
+     "64553",
+     "64568",
+     "0908T",
+     "C1767",
+     "C1778",
+     "C1816",
+     "C1820",
+     "C1883",
+     "L8679",
+     "L8680",
+     "L8682",
+     "L8683",
+     "L8685",
+     "L8686",
+     "L8687",
+     "L8688",
+     "C1607"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 2, page 3, page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0350_coveragepositioncriteria_vagus_nerve_stimulation.pdf",
+    "source_id": "vagus_nerve_stimulation|Cigna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "0908T",
+     "C1607",
+     "C1767",
+     "C1778",
+     "C1816",
+     "C1820",
+     "C1883"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "61885",
+     "61886",
+     "64553",
+     "64568",
+     "64570",
+     "A4541",
+     "E0733",
+     "E0735",
+     "E0770",
+     "E1399",
+     "L8679",
+     "L8680",
+     "L8682",
+     "L8683",
+     "L8685",
+     "L8686",
+     "L8687",
+     "L8688"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 2, page 3",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/vagus-nerve-stimulation.pdf",
+    "source_id": "vagus_nerve_stimulation|UnitedHealthcare|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "61885",
+     "64570",
+     "A4541",
+     "E0733",
+     "E0735",
+     "E0770",
+     "E1399"
+    ]
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 23.8,
+  "score_breakdown": {
+   "size": 0.56,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F080"
+ },
+ {
+  "kind": "gap",
+  "topic": "transcatheter_aortic_valve",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Cigna vs UnitedHealthcare (0 only at Cigna, 12 only at UnitedHealthcare)",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": [
+     "33361",
+     "33362",
+     "33363",
+     "33364",
+     "33365",
+     "33366",
+     "33477",
+     "33418",
+     "0483T",
+     "0484T",
+     "0569T",
+     "0570T",
+     "0646T"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 5, page 6",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0501_coveragepositioncriteria_transcatheter_aortic_pulmonary_valve.pdf",
+    "source_id": "transcatheter_aortic_valve|Cigna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "0345T",
+     "0483T",
+     "0484T",
+     "0543T",
+     "0544T",
+     "0545T",
+     "0569T",
+     "0570T",
+     "0646T",
+     "0805T",
+     "0806T",
+     "33361",
+     "33362",
+     "33363",
+     "33364",
+     "33365",
+     "33366",
+     "33367",
+     "33368",
+     "33369",
+     "33370",
+     "33418",
+     "33419",
+     "33477",
+     "93799"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 4, page 5",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcatheter-heart-valve-procedures.pdf",
+    "source_id": "transcatheter_aortic_valve|UnitedHealthcare|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "0345T",
+     "0543T",
+     "0544T",
+     "0545T",
+     "0805T",
+     "0806T",
+     "33367",
+     "33368",
+     "33369",
+     "33370",
+     "33419",
+     "93799"
+    ]
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 20.4,
+  "score_breakdown": {
+   "size": 0.48,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F081"
+ },
+ {
+  "kind": "gap",
+  "topic": "cochlear_implants",
+  "field": "vendor_deferral",
+  "title": "Criteria handed to a vendor tool: stated by UnitedHealthcare, not stated by Aetna, Cigna, Medicare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0013.html",
+    "source_id": "cochlear_implants|Aetna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf",
+    "source_id": "cochlear_implants|Cigna|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "Medicare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=3",
+    "source_id": "cochlear_implants|Medicare|baseline",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "InterQual",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "For medical necessity clinical coverage criteria, refer to the InterQual",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf",
+    "source_id": "cochlear_implants|UnitedHealthcare|policy",
+    "confidence": 1.0,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 1.0
+    }
+   }
+  ],
+  "why_it_matters": "When criteria sit in a vendor tool, the public policy cannot be audited directly. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 20.0,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.4,
+   "confidence": 1.0
+  },
+  "id": "F082"
+ },
+ {
+  "kind": "gap",
+  "topic": "bariatric_surgery",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Cigna vs UnitedHealthcare (15 only at Cigna, 5 only at UnitedHealthcare)",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": [
+     "43633",
+     "43644",
+     "43645",
+     "43659",
+     "43770",
+     "43775",
+     "43842",
+     "43843",
+     "43845",
+     "43846",
+     "43847",
+     "43889",
+     "43999",
+     "44799",
+     "43881",
+     "64553",
+     "64568",
+     "64590",
+     "0908T",
+     "43289",
+     "43290",
+     "43499",
+     "44238",
+     "64999",
+     "0813T",
+     "43771",
+     "43772",
+     "43773",
+     "43774",
+     "C9785",
+     "43848",
+     "43860",
+     "43865",
+     "43886",
+     "43888",
+     "43631",
+     "43632",
+     "43634",
+     "47379",
+     "43235"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 8, page 9, page 10, page 11, page 12, page 13",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf",
+    "source_id": "bariatric_surgery|Cigna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "0908T",
+     "43235",
+     "43289",
+     "43499",
+     "43631",
+     "43632",
+     "43633",
+     "43634",
+     "43842",
+     "44238",
+     "44799",
+     "47379",
+     "64553",
+     "64568",
+     "C9785"
+    ]
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "43775",
+     "0813T",
+     "43290",
+     "43291",
+     "43644",
+     "43645",
+     "43647",
+     "43648",
+     "43659",
+     "43770",
+     "43771",
+     "43772",
+     "43773",
+     "43774",
+     "43843",
+     "43845",
+     "43846",
+     "43847",
+     "43848",
+     "43860",
+     "43865",
+     "43881",
+     "43886",
+     "43887",
+     "43888",
+     "43889",
+     "43999",
+     "64590",
+     "64595",
+     "64999"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 4, page 5, page 6",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+    "source_id": "bariatric_surgery|UnitedHealthcare|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "43291",
+     "43647",
+     "43648",
+     "43887",
+     "64595"
+    ]
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 18.9,
+  "score_breakdown": {
+   "size": 0.444,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F083"
+ },
+ {
+  "kind": "gap",
+  "topic": "breast_reduction",
+  "field": "vendor_deferral",
+  "title": "Criteria handed to a vendor tool: stated by UnitedHealthcare, not stated by Aetna, Cigna",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0017.html",
+    "source_id": "breast_reduction|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0152_coveragepositioncriteria_reduction_mammoplasty_for_macromastia.pdf",
+    "source_id": "breast_reduction|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": "InterQual",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "necessity clinical coverage criteria, refer to the InterQual® CP: Procedures: Reduction Mammaplasty, Female Reduction",
+    "location": "page 1",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-reduction-surgery.pdf",
+    "source_id": "breast_reduction|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "When criteria sit in a vendor tool, the public policy cannot be audited directly. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 16.2,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.4,
+   "confidence": 0.812
+  },
+  "id": "F084"
+ },
+ {
+  "kind": "gap",
+  "topic": "epidural_steroid_injections",
+  "field": "vendor_deferral",
+  "title": "Criteria handed to a vendor tool: stated by Cigna, not stated by Aetna, UnitedHealthcare",
+  "sides": [
+   {
+    "payer": "Aetna",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+    "source_id": "epidural_steroid_injections|Aetna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "Cigna",
+    "value": "eviCore",
+    "status": "stated",
+    "check": "accepted",
+    "quote": "Musculoskeletal Services/ Procedures – eviCore Guidelines In certain markets, Cigna delegates utilization management",
+    "location": "page 1",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/eviCore_Guidelines-MSK_Services_Procedures.pdf",
+    "source_id": "epidural_steroid_injections|Cigna|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": null,
+    "status": "not_stated",
+    "check": "no_quote_needed",
+    "quote": null,
+    "location": null,
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/epidural-steroid-injections-spinal-pain.pdf",
+    "source_id": "epidural_steroid_injections|UnitedHealthcare|policy",
+    "confidence": 0.812,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5
+    }
+   }
+  ],
+  "why_it_matters": "When criteria sit in a vendor tool, the public policy cannot be audited directly. Not stated is not the same as no.",
+  "audit_check": "Confirm the silent payer's rule in its other documents (benefit plan, prior-authorization list) before treating this as a difference.",
+  "score": 16.2,
+  "score_breakdown": {
+   "size": 0.5,
+   "payment_relevance": 0.4,
+   "confidence": 0.812
+  },
+  "id": "F085"
+ },
+ {
+  "kind": "gap",
+  "topic": "hyperbaric_oxygen",
+  "field": "procedure_codes",
+  "title": "Procedure code lists differ: Cigna vs UnitedHealthcare (0 only at Cigna, 1 only at UnitedHealthcare)",
+  "sides": [
+   {
+    "payer": "Cigna",
+    "value": [
+     "99183",
+     "G0277",
+     "A4575"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 4",
+    "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf",
+    "source_id": "hyperbaric_oxygen|Cigna|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": []
+   },
+   {
+    "payer": "UnitedHealthcare",
+    "value": [
+     "99183",
+     "A4575",
+     "E0446",
+     "G0277"
+    ],
+    "status": "stated",
+    "check": "accepted",
+    "quote": "code table",
+    "location": "page 2",
+    "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf",
+    "source_id": "hyperbaric_oxygen|UnitedHealthcare|policy",
+    "confidence": 0.85,
+    "confidence_parts": {
+     "quote": 1.0,
+     "agreement": 0.5,
+     "codes": 1.0
+    },
+    "only_here": [
+     "E0446"
+    ]
+   }
+  ],
+  "why_it_matters": "Codes in one payer's table but not the other's may mean different billing expectations. Listing a code does not by itself mean it is covered.",
+  "audit_check": "For codes listed by only one payer, check how the other payer's claims with those codes were adjudicated.",
+  "score": 10.6,
+  "score_breakdown": {
+   "size": 0.25,
+   "payment_relevance": 0.5,
+   "confidence": 0.85
+  },
+  "id": "F086"
+ }
+]

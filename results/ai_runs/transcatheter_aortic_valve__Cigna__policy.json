@@ -1,0 +1,146 @@
+{
+  "source_id": "transcatheter_aortic_valve|Cigna|policy",
+  "sha256": "9871382eff2e1348b0bf0e9d5ad5bd9918e3372c5bd4b1d50748ec1c86d1855c",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "commercial",
+      "status": "stated",
+      "quote": "The following Coverage Policy applies to health benefit plans administered by Cigna Companies.",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "0501",
+      "status": "stated",
+      "quote": "Coverage Policy Number .. 0501",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": "2025-12-15",
+      "status": "stated",
+      "quote": "Effective Date .. 12/15/2025",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": "2026-11-15",
+      "status": "stated",
+      "quote": "Next Review Date .. 11/15/2026",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "symptoms_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "severe symptomatic calcified native aortic valve stenosis",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "min_ejection_fraction_pct": {
+      "value": 20,
+      "status": "stated",
+      "quote": "ejection fraction > 20%",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "heart_team_evaluation_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "documentation of a heart team discussion including a cardiac surgeon, interventional",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "in_person_operator_evaluation_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "facility_volume_requirement": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "tavr_symptomatic_severe_aortic_stenosis",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "is considered medically necessary when ALL of the following criteria are met",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "tavr_valve_in_valve_aortic",
+      "population": "adult",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Valve-in-valve transcatheter aortic valve implantation using a U.S. Food and Drug",
+        "location": "page 2",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}

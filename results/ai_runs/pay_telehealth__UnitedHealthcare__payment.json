@@ -1,0 +1,180 @@
+{
+  "source_id": "pay_telehealth|UnitedHealthcare|payment",
+  "sha256": "7b1a1f6f261090ace56a17d25ed772ece557378ae164fbea2fb7171298820db2",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "commercial",
+      "status": "stated",
+      "quote": "This Reimbursement Policy applies to all UnitedHealthcare Commercial benefit plans.",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": "2026R0046A",
+      "status": "stated",
+      "quote": "Policy Number 2026R0046A",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "telehealth_modifiers": {
+      "value": [
+        "95",
+        "GT",
+        "GQ",
+        "G0",
+        "93"
+      ],
+      "status": "stated",
+      "quote": "Modifiers 95, GT, GQ and G0 are not required to identify Telehealth services",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "telehealth_modifier_required": {
+      "value": "no",
+      "status": "stated",
+      "quote": "Modifiers 95, GT, GQ and G0 are not required to identify Telehealth services but are accepted as informational",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "place_of_service_codes": {
+      "value": [
+        "02",
+        "10"
+      ],
+      "status": "stated",
+      "quote": "reported with either place of service POS 02 or 10",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "audio_only_payable": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "which are appropriate for reporting real-time, interactive audio-only Telehealth, when appended with modifier 93, and reported with POS 02 or 10",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "asynchronous_payable": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "originating_site_fee_payable": {
+      "value": "conditional",
+      "status": "stated",
+      "quote": "Q3014 is not reimbursable when the Distant Site claim is reported with a POS 10",
+      "location": "page 2",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "payment_effect": {
+      "value": "Audio-only codes with modifier 93 outside the AMA audio-only list are not paid; the originating-site fee is not paid when the patient is at home (POS 10).",
+      "status": "stated",
+      "quote": "CPT codes reported with modifier 93 that are not included in Appendix T of the CPT code set will not be eligible for reimbursement.",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "documentation_required": {
+      "value": "Document as for an in-person visit and record that the visit was by audio-video.",
+      "status": "stated",
+      "quote": "should be documented to the same extent as an in-person visit",
+      "location": "page 5",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "bundling_rule": {
+      "value": "A virtual check-in tied to an E/M in the prior 7 days, or leading to one within 24 hours, is bundled into that visit.",
+      "status": "stated",
+      "quote": "the service is considered bundled into that in-person service",
+      "location": "page 5",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "home_as_originating_site": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "UnitedHealthcare recognizes home as an Originating Site for Telehealth services (no Telepresenter)",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "mental_health_in_person_visit_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": []
+}

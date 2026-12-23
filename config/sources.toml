@@ -1,0 +1,255 @@
+# Sources for the 10 chosen topics (see docs/SOURCE_VERIFICATION.md for why).
+# Every URL was checked in Phase 1. role: policy | future | baseline | payment
+# Medicare LCD/article detail needs the AMA/ADA/AHA license, accepted by the
+# owner personally; those entries are listed under [[license_gated]] and are
+# skipped until CMS_LICENSE_ACCEPTED=yes is set in .env.
+
+[topics]
+bariatric_surgery = "Bariatric surgery"
+hyperbaric_oxygen = "Hyperbaric oxygen therapy"
+vagus_nerve_stimulation = "Vagus nerve stimulation"
+transcatheter_aortic_valve = "Transcatheter aortic valve replacement"
+negative_pressure_wound_therapy = "Negative pressure wound therapy"
+cochlear_implants = "Cochlear implants"
+epidural_steroid_injections = "Epidural steroid injections"
+breast_reduction = "Breast reduction"
+pay_rebundling = "Rebundling of incidental and mutually exclusive procedures"
+pay_telehealth = "Telehealth payment and modifier rules"
+
+[[source]]
+topic = "bariatric_surgery"
+payer = "UnitedHealthcare"
+url = "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"
+[[source]]
+topic = "bariatric_surgery"
+payer = "Aetna"
+url = "https://www.aetna.com/cpb/medical/data/100_199/0157.html"
+[[source]]
+topic = "bariatric_surgery"
+payer = "Cigna"
+url = "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0051_coveragepositioncriteria_bariatric_surgery.pdf"
+[[source]]
+topic = "bariatric_surgery"
+payer = "Medicare"
+role = "baseline"
+url = "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=5"
+
+[[source]]
+topic = "hyperbaric_oxygen"
+payer = "UnitedHealthcare"
+url = "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/hyperbaric-topical-oxygen-therapy.pdf"
+[[source]]
+topic = "hyperbaric_oxygen"
+payer = "Aetna"
+url = "https://www.aetna.com/cpb/medical/data/100_199/0172.html"
+[[source]]
+topic = "hyperbaric_oxygen"
+payer = "Cigna"
+url = "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0053_coveragepositioncriteria_hyperbaric_oxygen.pdf"
+[[source]]
+topic = "hyperbaric_oxygen"
+payer = "Medicare"
+role = "baseline"
+url = "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=4"
+
+[[source]]
+topic = "vagus_nerve_stimulation"
+payer = "UnitedHealthcare"
+url = "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/vagus-nerve-stimulation.pdf"
+[[source]]
+topic = "vagus_nerve_stimulation"
+payer = "Aetna"
+url = "https://www.aetna.com/cpb/medical/data/100_199/0191.html"
+[[source]]
+topic = "vagus_nerve_stimulation"
+payer = "Cigna"
+url = "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0350_coveragepositioncriteria_vagus_nerve_stimulation.pdf"
+[[source]]
+topic = "vagus_nerve_stimulation"
+payer = "Medicare"
+role = "baseline"
+url = "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=230&ncdver=3"
+
+[[source]]
+topic = "transcatheter_aortic_valve"
+payer = "UnitedHealthcare"
+url = "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcatheter-heart-valve-procedures.pdf"
+[[source]]
+topic = "transcatheter_aortic_valve"
+payer = "Aetna"
+url = "https://www.aetna.com/cpb/medical/data/800_899/0826.html"
+[[source]]
+topic = "transcatheter_aortic_valve"
+payer = "Cigna"
+url = "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0501_coveragepositioncriteria_transcatheter_aortic_pulmonary_valve.pdf"
+[[source]]
+topic = "transcatheter_aortic_valve"
+payer = "Medicare"
+role = "baseline"
+url = "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=355&ncdver=3"
+
+[[source]]
+topic = "negative_pressure_wound_therapy"
+payer = "UnitedHealthcare"
+url = "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/negative-pressure-wound-therapy.pdf"
+[[source]]
+topic = "negative_pressure_wound_therapy"
+payer = "Aetna"
+url = "https://www.aetna.com/cpb/medical/data/300_399/0334.html"
+[[source]]
+topic = "negative_pressure_wound_therapy"
+payer = "Cigna"
+url = "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0064_coveragepositioncriteria_negative_pressure_vac.pdf"
+
+[[source]]
+topic = "cochlear_implants"
+payer = "UnitedHealthcare"
+url = "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/cochlear-implants.pdf"
+note = "Main criteria refer to InterQual; only own text is extracted."
+[[source]]
+topic = "cochlear_implants"
+payer = "Aetna"
+url = "https://www.aetna.com/cpb/medical/data/1_99/0013.html"
+[[source]]
+topic = "cochlear_implants"
+payer = "Cigna"
+url = "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0190_coveragepositioncriteria_cochlear_and_auditory_brainstem_implants.pdf"
+[[source]]
+topic = "cochlear_implants"
+payer = "Medicare"
+role = "baseline"
+url = "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=3"
+
+[[source]]
+topic = "epidural_steroid_injections"
+payer = "UnitedHealthcare"
+url = "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/epidural-steroid-injections-spinal-pain.pdf"
+[[source]]
+topic = "epidural_steroid_injections"
+payer = "Aetna"
+url = "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+[[source]]
+topic = "epidural_steroid_injections"
+payer = "Aetna"
+role = "policy_transforaminal"
+url = "https://www.aetna.com/cpb/medical/data/700_799/0722.html"
+[[source]]
+topic = "epidural_steroid_injections"
+payer = "Cigna"
+url = "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/eviCore_Guidelines-MSK_Services_Procedures.pdf"
+note = "Delegated to eviCore. Record the delegation only; do not extract vendor criteria."
+
+[[source]]
+topic = "breast_reduction"
+payer = "UnitedHealthcare"
+url = "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/breast-reduction-surgery.pdf"
+note = "Refers to InterQual. Record the deferral only."
+[[source]]
+topic = "breast_reduction"
+payer = "Aetna"
+url = "https://www.aetna.com/cpb/medical/data/1_99/0017.html"
+[[source]]
+topic = "breast_reduction"
+payer = "Cigna"
+url = "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_0152_coveragepositioncriteria_reduction_mammoplasty_for_macromastia.pdf"
+[[source]]
+topic = "breast_reduction"
+payer = "Cigna"
+role = "future"
+url = "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/mm_Future/mm_0152_coveragepositioncriteria_reduction_mammoplasty_for_macromastia.pdf"
+
+[[source]]
+topic = "pay_rebundling"
+payer = "UnitedHealthcare"
+role = "payment"
+url = "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Rebundling-Policy.pdf"
+[[source]]
+topic = "pay_rebundling"
+payer = "Aetna"
+role = "payment"
+url = "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/health-care-professionals/office_manual_hcp.pdf"
+note = "Provider manual; only the section 'Claims payment policy - rebundling' is in scope."
+
+[[source]]
+topic = "pay_telehealth"
+payer = "UnitedHealthcare"
+role = "payment"
+url = "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Telehealth-and-Telemedicine-Policy.pdf"
+[[source]]
+topic = "pay_telehealth"
+payer = "Aetna"
+role = "payment"
+url = "https://www.aetna.com/content/dam/aetna/pdfs/aetnacom/pdf/telemedicine.pdf"
+note = "Last review June 2021, past its own next-review date (June 2022)."
+
+[[license_gated]]
+topic = "negative_pressure_wound_therapy"
+payer = "Medicare"
+document = "LCD L33821"
+contractor = "CGS Administrators + Noridian Healthcare Solutions (DME MACs)"
+[[license_gated]]
+topic = "breast_reduction"
+payer = "Medicare"
+document = "LCD L35001"
+contractor = "Wellpoint Federal (Part A/B)"
+[[license_gated]]
+topic = "epidural_steroid_injections"
+payer = "Medicare"
+document = "LCDs L39036, L39240, L39054, L39015, L33906, L36920, L38994"
+contractor = "Wellpoint Federal, Noridian, WPS, CGS, First Coast, Novitas, Palmetto"
+
+# Previous NCD versions (official CMS Coverage API) for the version diff.
+
+[[source]]
+topic = "bariatric_surgery"
+payer = "Medicare"
+role = "previous"
+url = "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=57&ncdver=4"
+note = "NCD version 4, the version before the current baseline"
+
+[[source]]
+topic = "hyperbaric_oxygen"
+payer = "Medicare"
+role = "previous"
+url = "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=12&ncdver=3"
+note = "NCD version 3, the version before the current baseline"
+
+[[source]]
+topic = "vagus_nerve_stimulation"
+payer = "Medicare"
+role = "previous"
+url = "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=230&ncdver=2"
+note = "NCD version 2, the version before the current baseline"
+
+[[source]]
+topic = "transcatheter_aortic_valve"
+payer = "Medicare"
+role = "previous"
+url = "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=355&ncdver=2"
+note = "NCD version 2, the version before the current baseline"
+
+[[source]]
+topic = "cochlear_implants"
+payer = "Medicare"
+role = "previous"
+url = "https://api.coverage.cms.gov/v1/data/ncd/?ncdid=245&ncdver=2"
+note = "NCD version 2, the version before the current baseline"
+
+# Medicare telehealth payment rules (42 CFR), official eCFR text. eCFR refuses
+# automated clients (redirect to unblock.federalregister.gov), so these pages are
+# saved by hand by a team member in a browser and read from data/manual/.
+[[source]]
+topic = "pay_telehealth"
+payer = "Medicare"
+role = "baseline"
+url = "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.78"
+manual_file = "ecfr/42cfr410.78.html"
+note = "42 CFR 410.78 Telehealth services (hand-saved from eCFR)"
+
+[[source]]
+topic = "pay_telehealth"
+payer = "Medicare"
+role = "baseline_fee"
+url = "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-414/subpart-B/section-414.65"
+manual_file = "ecfr/42cfr414.65.html"
+note = "42 CFR 414.65 Payment for telehealth services, incl. originating-site fee (hand-saved from eCFR)"

@@ -1,0 +1,179 @@
+{
+  "source_id": "pay_telehealth|Aetna|payment",
+  "sha256": "a9b8a5e1f09c9550f90d2727c02e22e47960de2e30ee45ed2b08277251922d82",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "commercial",
+      "status": "stated",
+      "quote": "Telemedicine for Commercial Plans",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "policy_number": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "effective_date": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "last_review_date": {
+      "value": "2021-06",
+      "status": "stated",
+      "quote": "Last Review: June, 2021",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "next_review_date": {
+      "value": "2022-06",
+      "status": "stated",
+      "quote": "Next Review June, 2022",
+      "location": "page 1",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "telehealth_modifiers": {
+      "value": [
+        "GT",
+        "95",
+        "FR",
+        "FQ",
+        "93",
+        "GQ",
+        "G0"
+      ],
+      "status": "stated",
+      "quote": "Modifiers GT, 95, FR",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "telehealth_modifier_required": {
+      "value": "yes",
+      "status": "stated",
+      "quote": "When a provider reports modifier GT or 95, it certifies the patient received services via an audiovisual telecommunications system.",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "place_of_service_codes": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "audio_only_payable": {
+      "value": "no",
+      "status": "stated",
+      "quote": "We don't pay for Synchronous Telemedicine Service Rendered Via Telephone or Other Real-Time Interactive Audio-Only Telecommunications System",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "asynchronous_payable": {
+      "value": "no",
+      "status": "stated",
+      "quote": "We don't pay for asynchronous telemedicine services.",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "originating_site_fee_payable": {
+      "value": "no",
+      "status": "stated",
+      "quote": "Charges for telehealth services or transmission fees aren't eligible for payment.",
+      "location": "page 4",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "payment_effect": {
+      "value": "Audio-only, asynchronous services and transmission fees are not paid; they are treated as incidental to the E/M visit.",
+      "status": "stated",
+      "quote": "These services are incidental to the charges associated with the evaluation and management of the patient.",
+      "location": "page 4",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "documentation_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "bundling_rule": {
+      "value": "Asynchronous services are incidental to the overall episode of care.",
+      "status": "stated",
+      "quote": "These services are considered incidental to the overall episode of care for the member.",
+      "location": "page 3",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "home_as_originating_site": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "mental_health_in_person_visit_required": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": []
+}

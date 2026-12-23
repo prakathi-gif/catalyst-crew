@@ -1,0 +1,181 @@
+{
+  "source_id": "hyperbaric_oxygen|Medicare|baseline",
+  "sha256": "bb030506a6ad92d6fdfaa0e13ac5f37b385dac2af2fd1cddee8a643864fcaebd",
+  "extractor": "ai-claude-opus-5.5-session-v1",
+  "prompt_version": "extract_v1:9ab845d4bd49",
+  "fields": {
+    "plan_type": {
+      "value": "medicare_ffs",
+      "status": "stated",
+      "quote": "For purposes of coverage under Medicare",
+      "location": "field: item_service_description",
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "vendor_deferral": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "prior_authorization": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "diabetic_wound_max_sessions": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    },
+    "hearing_loss_start_window": {
+      "value": null,
+      "status": "not_stated",
+      "quote": null,
+      "location": null,
+      "check": null,
+      "confidence": null,
+      "confidence_parts": {}
+    }
+  },
+  "indications": [
+    {
+      "procedure": "hbot_thermal_burns",
+      "population": "all",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "Skin burns (thermal).",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_severe_anemia",
+      "population": "all",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "Exceptional blood loss anemia.",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_sudden_hearing_loss",
+      "population": "all",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "All other indications not specified under §270.4(A) are not covered under the Medicare program.",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_central_retinal_artery_occlusion",
+      "population": "all",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "All other indications not specified under §270.4(A) are not covered under the Medicare program.",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_intracranial_abscess",
+      "population": "all",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "All other indications not specified under §270.4(A) are not covered under the Medicare program.",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_avascular_necrosis",
+      "population": "all",
+      "decision": {
+        "value": "not_covered",
+        "status": "stated",
+        "quote": "All other indications not specified under §270.4(A) are not covered under the Medicare program.",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_diabetic_lower_extremity_wounds",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Diabetic wounds of the lower extremities in patients who meet the following three criteria:",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_actinomycosis",
+      "population": "all",
+      "decision": {
+        "value": "covered",
+        "status": "stated",
+        "quote": "Actinomycosis, only as an adjunct to conventional therapy when the disease process is refractory to antibiotics and surgical treatment",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    },
+    {
+      "procedure": "hbot_topical_oxygen_wounds",
+      "population": "all",
+      "decision": {
+        "value": "local_discretion",
+        "status": "stated",
+        "quote": "may determine coverage of topical application of oxygen for chronic non-healing wounds",
+        "location": "field: indications_limitations",
+        "check": null,
+        "confidence": null,
+        "confidence_parts": {}
+      },
+      "codes": []
+    }
+  ]
+}
