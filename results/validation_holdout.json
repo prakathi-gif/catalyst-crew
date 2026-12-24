@@ -1,0 +1,76 @@
+{
+ "split": "holdout",
+ "policies": [
+  "V2",
+  "V3",
+  "V4"
+ ],
+ "labelers": [
+  "labeler_1"
+ ],
+ "scored_at": "2026-12-24T11:37:47",
+ "agreement": {
+  "rows_labeled_by_both": 0,
+  "rows_agreed": 0,
+  "percent_agreement": null,
+  "unresolved": [],
+  "single_labeler": true
+ },
+ "per_field": [
+  {
+   "field": "policy_number",
+   "rows": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  {
+   "field": "effective_date",
+   "rows": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  {
+   "field": "plan_type",
+   "rows": 1,
+   "tp": 0,
+   "fp": 0,
+   "fn": 1,
+   "precision": null,
+   "recall": 0.0
+  },
+  {
+   "field": "procedure_codes",
+   "rows": 1,
+   "tp": 52,
+   "fp": 16,
+   "fn": 0,
+   "precision": 0.765,
+   "recall": 1.0
+  },
+  {
+   "field": "prior_authorization",
+   "rows": 1,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "precision": null,
+   "recall": null
+  },
+  {
+   "field": "vendor_deferral",
+   "rows": 1,
+   "tp": 0,
+   "fp": 0,
+   "fn": 1,
+   "precision": null,
+   "recall": 0.0
+  }
+ ],
+ "note": "Scored on the holdout set (V2, V3, V4) against hand labels by 1 labeler(s). Small sample: treat as indicative. Single labeler: no second person was available, so no agreement between labelers was measured."
+}

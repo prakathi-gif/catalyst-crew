@@ -80,7 +80,18 @@ purpose.
   precision 1.0 / recall 1.0 (30 of 30), and prior authorization matches
   (both "not stated"). Vendor deferral is still a miss: the labeler says
   InterQual, the pipeline says none. It is kept as measured.
-- Holdout: not yet scored. Note: the label forms that were built list V1
+- Holdout V2 (Aetna bariatric) was scored once, on 2026-12-24, with
+  `evaluate --holdout --single-labeler`:
+  - policy number and effective date matched;
+  - prior authorization matched (both "not stated");
+  - codes precision 0.765 / recall 1.0;
+  - plan type and vendor deferral missed (the pipeline said not stated; the
+    labeler chose Medicare Advantage and MCG).
+  - 3 of 6 fields correct. No changes were made after this run. One
+    formatting fix was made before it: the labeler had typed the Q10 codes
+    on the lines below "ANSWER:", and they were moved onto that line
+    unchanged. V3 and V4 are unlabeled.
+- Earlier note: Note: the label forms that were built list V1
   and V2 (not V4). labeler_1's form has answers for V2 as well; they have
   not been scored, and should be checked by the labeler before the one-time
   `--holdout` run.

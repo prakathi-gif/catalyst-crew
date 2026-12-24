@@ -524,17 +524,18 @@ for i, (h, b) in enumerate(items):
     card(s, x, y, 5.95, 2.45, h, b, num=i + 1, body_size=15)
 
 # 12 Validation ---------------------------------------------------------
-s = content_slide("Validation: first measured accuracy",
-                  "Tune set V1 = UHC bariatric, scored 2026-12-23 by one labeler, by hand, without AI. "
-                  "Indicative only. Holdout scored once, at the end.")
+s = content_slide("Validation: measured accuracy",
+                  "Tune V1 = UHC bariatric; holdout V2 = Aetna bariatric, scored once. One labeler, "
+                  "by hand, without AI. Indicative only.")
 rows = [
-    ("Field (tune set V1)", "Precision", "Recall"),
-    ("Policy number", "1.0", "1.0"),
-    ("Effective date", "1.0", "1.0"),
-    ("Plan type", "1.0", "1.0"),
-    ("Procedure codes (30 as a set)", "1.0", "1.0"),
-    ("Prior authorization (not stated)", "match", "match"),
-    ("Vendor deferral", "n/a", "0.0"),
+    ("Field", "Tune V1", "Holdout V2"),
+    ("Policy number", "match", "match"),
+    ("Effective date", "match", "match"),
+    ("Plan type", "match", "miss"),
+    ("Procedure codes P / R", "1.0 / 1.0", "0.77 / 1.0"),
+    ("Prior authorization", "match", "match"),
+    ("Vendor deferral", "miss", "miss"),
+    ("Fields correct", "5 of 6", "3 of 6"),
 ]
 tbl = s.shapes.add_table(len(rows), 3, Inches(0.6), Inches(1.5), Inches(6.6), Inches(4.2)).table
 for j, wv in enumerate([3.8, 1.4, 1.4]):
@@ -552,15 +553,15 @@ for i, r in enumerate(rows):
         run.font.size = Pt(15)
         run.font.name = BODY
         run.font.bold = i == 0
-        run.font.color.rgb = WHITE if i == 0 else (RED if v == "0.0" else DARK)
+        run.font.color.rgb = WHITE if i == 0 else (RED if v == "miss" else DARK)
 box(s, 7.6, 1.5, 5.1, 5.2, LIGHT)
 text(s, 7.85, 1.65, 4.6, 0.5, "How the kit works", size=18, color=INK, bold=True)
 text(s, 7.85, 2.2, 4.6, 4.4, [
     ("Sample chosen before extraction; tune / holdout split fixed up front", {}),
     ("Guide, workbook and plain-text forms; two labelers work alone", {}),
     ("Codes scored as sets, fixed fields by exact match", {}),
-    ("Error analysis: first label missed 17 codes; labeler re-checked the page and fixed it", {}),
-    ("5 of 6 fields match. Vendor deferral is a real disagreement, kept as measured", {"color": RED}),
+    ("Error analysis on the tune set: the first label missed 17 codes; the labeler re-checked and fixed it", {}),
+    ("Holdout run once, nothing tuned after. Misses: plan type and vendor deferral (we said not stated)", {"color": RED}),
 ], size=14)
 
 # 13 Limitations --------------------------------------------------------

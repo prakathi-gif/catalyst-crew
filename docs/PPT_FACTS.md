@@ -244,5 +244,13 @@ yet measured.
   - prior authorization: matched (both "not stated");
   - vendor deferral: missed (labeler: InterQual; pipeline: none). Kept.
   - So 5 of 6 fields match.
-- No two-person agreement yet (single labeler). Holdout not yet scored.
+- Holdout V2 (Aetna bariatric), scored once 2026-12-24 11:37
+  (results/validation_holdout.json):
+  - policy number and effective date matched;
+  - prior authorization matched (both "not stated");
+  - procedure codes precision 0.765, recall 1.0 (52 matched, 16 extra);
+  - plan type missed (label: Medicare Advantage; pipeline: not stated);
+  - vendor deferral missed (label: MCG; pipeline: not stated).
+  - So 3 of 6 fields correct. Nothing was tuned after the run.
+- No two-person agreement yet (single labeler).
 - Slide 10 should show these numbers and say "1 policy, indicative only".

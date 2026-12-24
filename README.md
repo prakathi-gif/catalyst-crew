@@ -163,8 +163,14 @@ How trust is enforced:
   (labeler: InterQual, pipeline: none). 5 of 6 fields correct. The first
   scoring gave codes precision 0.433, because the label left out 17 codes.
   The labeler re-checked the page and corrected the label by hand; see
-  validation/V1_DISAGREEMENTS.md. Indicative only: 1 policy. Holdout not
-  yet scored.
+  validation/V1_DISAGREEMENTS.md. Indicative only: 1 policy.
+- Holdout (V2, Aetna bariatric, scored once on 2026-12-24 with
+  `evaluate --holdout`, one labeler; results/validation_holdout.json):
+  policy number and effective date matched; procedure codes precision
+  0.765 / recall 1.0 (52 matched, 16 extra); prior authorization matched
+  (both "not stated"); plan type missed (labeler: Medicare Advantage,
+  pipeline: not stated); vendor deferral missed (labeler: MCG, pipeline:
+  not stated). 3 of 6 fields correct. Nothing was tuned after this run.
 
 ## Limitations
 

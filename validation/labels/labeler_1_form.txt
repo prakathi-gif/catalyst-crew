@@ -57,32 +57,32 @@ Fingerprint    : d5e7bc06c93f3bf9
 
 Q7. [V2.policy_number] Policy number exactly as printed
    (copy it exactly as printed; if the document does not state it, type NOT STATED)
-ANSWER: 2026T0362SS
+ANSWER: 0157
 WHERE (optional): 
 
 Q8. [V2.effective_date] Effective date of this version
    (copy it as printed, e.g. 1/31/2099; if the document does not state it, type NOT STATED)
-ANSWER: 2/14/2024
+ANSWER: 03/16/1997
 WHERE (optional): 
 
 Q9. [V2.plan_type] Which plan type does the document say it applies to?
    A) commercial   B) medicare advantage   C) medicaid   D) not stated
-ANSWER (letter): c.
+ANSWER (letter): B
 WHERE (optional): 
 
 Q10. [V2.procedure_codes] All CPT/HCPCS codes listed in the document's code tables
    (list every CPT/HCPCS code in the code table(s), separated by commas; a range may be written as printed, e.g. 99990-99992; if the document does not state it, type NOT STATED)
-ANSWER: 43644,43645,43770,43771,44202,s2083,s9449
+ANSWER: 43644 43645 43770 43771 43772 43773 43774 43775 43842 43843 43845 43846 43847 43848 43886 43887 43888 44202 43620 43621 43622 43631 43632 43633 43634 43635 47000 47001 49255 86140 86141 43280 43281 43282 43327 43328 43332 43333 43334 43335 43336 43337 43659 43800 43999 47562 - 47620 49324 49326 49621 74240 74246
 WHERE (optional): 
 
 Q11. [V2.prior_authorization] Does THIS document say prior authorization is required?
    A) required   B) not required   C) not stated
-ANSWER (letter): a.required
+ANSWER (letter):C
 WHERE (optional): 
 
 Q12. [V2.vendor_deferral] Does the policy hand its main criteria to a vendor tool?
    A) none   B) InterQual   C) MCG   D) eviCore   E) other
-ANSWER (letter): e.other
+ANSWER (letter): c
 WHERE (optional): 
 
 END OF FORM - save the file and tell the team you are done.
