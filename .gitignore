@@ -24,3 +24,6 @@ data/manual/
 
 # Local run logs
 *.log
+
+# Office lock files
+~$*

@@ -62,5 +62,17 @@ purpose.
 
 ## Status
 
-Labels not yet scored. Agreement and precision/recall: **not yet measured**.
-No number is reported until the team's labels are scored.
+- The second labeler was not available, so the forms were filled by one
+  person (the project owner), by hand, without AI. **Agreement between two
+  labelers was not measured.** Scores use `evaluate --single-labeler`, which
+  writes this into the result file.
+- Tune set V1 (UHC bariatric), scored 2026-12-23, 1 policy, 6 fields:
+  policy number, effective date and plan type matched; procedure codes
+  precision 0.433 / recall 1.0 (13 codes labeled, 30 extracted from the code
+  tables); prior authorization and vendor deferral did not match (the
+  pipeline said not stated). See `results/validation.json`.
+- Holdout: not yet scored. Note: the label forms that were built list V1
+  and V2 (not V4). labeler_1's form has answers for V2 as well; they have
+  not been scored, and should be checked by the labeler before the one-time
+  `--holdout` run.
+- 4 policies, not the 10-15 the brief asks for. This is a deadline cut.

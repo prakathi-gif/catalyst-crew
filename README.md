@@ -67,7 +67,7 @@ How trust is enforced:
   goes to the review queue. Codes are checked one by one: a code that is not
   in the source is removed.
 - **Confidence.** Computed by code, never by the model:
-  0.5 Ã— quote check + 0.3 Ã— agreement between the two runs + 0.2 Ã— code checks.
+  0.5 x quote check + 0.3 x agreement between the two runs + 0.2 x code checks.
 - **Two runs.** If the two runs disagree, the field becomes "needs_review".
 - **"Not stated" is not "no".** Silence is ranked as a gap, separately
   from true conflicts.
@@ -156,8 +156,11 @@ How trust is enforced:
   - bariatric 2012 -> 2013: facility certification requirement dropped;
   - TAVR 2019 -> 2026: rewritten.
   The 6th pair is Cigna 0152 current vs. future copy (table of contents only).
-- Extraction accuracy against hand labels: **not yet measured**. It is shown
-  on the dashboard only after the team's labels are scored.
+- Extraction accuracy against hand labels (tune set V1, UHC bariatric, one
+  labeler, results/validation.json): policy number, effective date and plan
+  type matched; procedure codes precision 0.433 / recall 1.0 (13 codes
+  labeled, 30 extracted); prior authorization and vendor deferral missed
+  (recall 0). Indicative only: 1 policy. Holdout not yet scored.
 
 ## Limitations
 
@@ -171,10 +174,10 @@ How trust is enforced:
 - Payment topics compare UnitedHealthcare with Aetna only. Cigna's payment
   policies are robots-disallowed, and Aetna's full set needs a portal login.
   Aetna's telemedicine policy dates from 2021 and is past its review date.
-- The AI run (run B) covers 14 documents (4 of 10 topics). It was done
+- The AI run (run B) covers 22 documents (6 of 10 topics). It was done
   in-session by Claude Opus 5.5, following the frozen prompt, and saved as
   cached responses, because the budget is $0 and no local model was running.
-  The other 6 clinical topics have the rules run only (agreement scored
+  The other 4 clinical topics have the rules run only (agreement scored
   0.5); their criteria and per-indication decisions are not extracted, so
   their findings are limited to code lists, vendor deferral and freshness.
 - Medicare LCD details need the AMA/ADA/AHA license, which the owner
@@ -184,7 +187,9 @@ How trust is enforced:
   The real version diffs therefore come from Medicare NCDs, whose earlier
   versions the CMS Coverage API serves. Every refresh stores changed payer
   files as new versions, so commercial diffs build up over time.
-- The validation set is small (2 policies, 6 fields). See validation/README.md.
+- The validation set is small: 4 policies sampled, 1 scored so far (V1, tune
+  set, 6 fields, one labeler, so no two-person agreement). The brief asks
+  for 10-15. See validation/README.md and results/validation.json.
 - UnitedHealthcare breast reduction and parts of other topics defer to
   InterQual. Only that deferral is recorded.
 - Not verified: a fresh `pip install` into a new environment and a

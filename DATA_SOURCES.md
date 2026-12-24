@@ -108,4 +108,8 @@ later; their checks then switch on with no code change.
   blocked on our network. Copies on other sites are not official and are
   not used.
 - **Medicare LCDs.** These need the AMA/ADA/AHA license. Only the owner may
-  read and accept it. We do not call the license endpoint ourselves.
+  read and accept it. We do not call the license endpoint ourselves. On
+  2026-12-23 the owner tried to open the license page on the Medicare
+  Coverage Database in a browser and got "access denied", so LCDs were not
+  used. We did not try to get around the block. NCDs are the Medicare
+  baseline for every clinical topic.

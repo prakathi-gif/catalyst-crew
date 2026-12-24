@@ -225,3 +225,17 @@ yet measured.
   dB floor; UHC defers part of its criteria to InterQual.
 - Labeling: plain-text multiple-choice forms added because Excel was not
   usable. Accuracy numbers: still pending the team's labels.
+
+## Final check 2026-12-24 (verified)
+
+- 37 of 37 offline tests pass in a freshly created Python 3.14 environment
+  (`pip install -e ".[dev]"`); the dashboard renders all 6 tabs from the
+  saved results.
+- Accuracy on the tune set (V1, UHC bariatric, 1 labeler; results/validation.json):
+  - policy number, effective date, plan type: matched (3 of 3);
+  - procedure codes: precision 0.433, recall 1.0 (13 labeled, 30 extracted:
+    we read every code table, the labeler listed the main ones);
+  - prior authorization and vendor deferral: missed (pipeline said "not
+    stated", labeler found them). Honest failure to show.
+- No two-person agreement yet (single labeler). Holdout not yet scored.
+- Slide 10 should show these numbers and say "1 policy, indicative only".
