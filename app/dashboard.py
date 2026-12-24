@@ -123,6 +123,7 @@ findings = load("findings", [])
 diffs = load("diffs", [])
 summary = load("summary", {})
 validation = load("validation")
+validation_holdout = load("validation_holdout")
 
 TOPIC_NAMES = {
     "bariatric_surgery": "Bariatric surgery", "hyperbaric_oxygen": "Hyperbaric oxygen",
@@ -480,10 +481,14 @@ with tabs[5]:
                    "presence in the source).")
     st.markdown("#### Human-labeled validation set")
     if validation:
-        st.write(validation.get("note", ""))
-        st.dataframe(validation.get("per_field", []), use_container_width=True, hide_index=True,
-                     column_config={"precision": st.column_config.ProgressColumn("precision", min_value=0, max_value=1),
-                                    "recall": st.column_config.ProgressColumn("recall", min_value=0, max_value=1)})
+        for title, v in (("Tune set", validation), ("Holdout (scored once)", validation_holdout)):
+            if not v:
+                continue
+            st.markdown(f"**{title}: {', '.join(v.get('policies', []))}**")
+            st.write(v.get("note", ""))
+            st.dataframe(v.get("per_field", []), use_container_width=True, hide_index=True,
+                         column_config={"precision": st.column_config.ProgressColumn("precision", min_value=0, max_value=1),
+                                        "recall": st.column_config.ProgressColumn("recall", min_value=0, max_value=1)})
         ag = validation.get("agreement") or {}
         if ag.get("single_labeler"):
             st.warning("One labeler only: agreement between two labelers was not measured.")

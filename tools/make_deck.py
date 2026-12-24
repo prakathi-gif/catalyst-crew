@@ -569,7 +569,7 @@ s = content_slide("Limitations and next steps",
                   "Every cut is disclosed in README.md and DATA_SOURCES.md.")
 lim = [
     "www.cms.gov blocked on our network: no NCCI PTP / MUE baseline; HCPCS checked by format and presence",
-    "Validation set small: 4 policies sampled, 1 scored, single labeler (brief asks 10-15)",
+    "Validation set small: 4 policies sampled, 2 scored (1 tune, 1 holdout), single labeler (brief asks 10-15)",
     "AI run covers 6 of 10 topics; 4 clinical topics have the rules run only",
     "Payment topics: UHC vs Aetna (+ Medicare telehealth); Cigna payment policies are robots-disallowed",
     "LCD details need the AMA license; commercial version history builds up with each refresh",
