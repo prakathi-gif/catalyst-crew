@@ -1,5 +1,7 @@
 # PolicyBench: Policy Benchmarking Pipeline Across Top Payers
 
+**Team name:** Catalyst Crew · **Team members:** Prakathi VM, Preethika SU
+
 **EXL Payment Integrity Hackathon, Problem 1.** PolicyBench turns public payer
 policies (UnitedHealthcare, Aetna and Cigna, commercial plans only) and the
 Medicare NCD baseline into structured, cited records. It then compares them
