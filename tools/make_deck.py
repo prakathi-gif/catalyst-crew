@@ -252,6 +252,9 @@ for i, (big, lab) in enumerate([("42", "documents"), ("86", "ranked leads"), ("0
 picture(s, "overview", 7.0, 1.55, 5.75, frame=RGBColor(0x2A, 0x55, 0x78))
 text(s, 7.0, 5.0, 5.75, 0.8, "UnitedHealthcare  |  Aetna  |  Cigna  |  Medicare baseline (NCDs, 42 CFR)",
      size=13, color=RGBColor(0xCF, 0xDD, 0xE6), align=PP_ALIGN.CENTER)
+box(s, 7.0, 5.75, 5.75, 1.05, RGBColor(0x14, 0x3A, 0x5C))
+text(s, 7.25, 5.85, 5.3, 0.4, "TEAM NAME:  CATALYST CREW", size=14, color=AMBER, bold=True)
+text(s, 7.25, 6.25, 5.3, 0.45, "TEAM MEMBERS:  Prakathi VM, Preethika SU", size=15, color=WHITE, bold=True)
 s.notes_slide.notes_text_frame.text = "Not a chatbot: a re-runnable pipeline. Every finding links to its exact source text."
 
 # 2 Problem -------------------------------------------------------------
