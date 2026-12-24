@@ -6,6 +6,10 @@ Medicare NCD baseline into structured, cited records. It then compares them
 and ranks the differences as **leads for payment-integrity review**. A lead
 is not an accusation and not a proven overpayment.
 
+Demo video (2:22, captioned dashboard walkthrough):
+[docs/PolicyBench_demo.mp4](docs/PolicyBench_demo.mp4). Deck:
+[docs/PolicyBench_deck.pptx](docs/PolicyBench_deck.pptx).
+
 ## Quick demo (no network, no API key)
 
 ```
