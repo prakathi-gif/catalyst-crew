@@ -237,5 +237,12 @@ yet measured.
     we read every code table, the labeler listed the main ones);
   - prior authorization and vendor deferral: missed (pipeline said "not
     stated", labeler found them). Honest failure to show.
+- Re-scored 2026-12-24 10:48. The labeler re-checked V1 against the PDF and
+  edited the form by hand (V1_DISAGREEMENTS.md):
+  - policy number, effective date, plan type: matched (3 of 3);
+  - procedure codes: precision 1.0, recall 1.0 (30 of 30);
+  - prior authorization: matched (both "not stated");
+  - vendor deferral: missed (labeler: InterQual; pipeline: none). Kept.
+  - So 5 of 6 fields match.
 - No two-person agreement yet (single labeler). Holdout not yet scored.
 - Slide 10 should show these numbers and say "1 policy, indicative only".

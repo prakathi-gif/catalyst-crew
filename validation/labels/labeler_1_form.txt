@@ -35,17 +35,17 @@ WHERE (optional):
 
 Q4. [V1.procedure_codes] All CPT/HCPCS codes listed in the document's code tables
    (list every CPT/HCPCS code in the code table(s), separated by commas; a range may be written as printed, e.g. 99990-99992; if the document does not state it, type NOT STATED)
-ANSWER: 0813T,43290,43291,43644,43645,43647,43648,43659,43770,43773,43774,43775,64999
+ANSWER: 0813T,43290,43291,0813T 43290 ,43291 43644 43645 43647 43648 43659 43770 43771 43772 43773 43774  43775 43843 43845 43846 43847 43848 43860 43865 43881 43886 43887 43888 43889 43999 64590 64595,  64999 
 WHERE (optional): 
 
 Q5. [V1.prior_authorization] Does THIS document say prior authorization is required?
    A) required   B) not required   C) not stated
-ANSWER (letter): A.REQUIRED
+ANSWER (letter): c
 WHERE (optional):11 
 
 Q6. [V1.vendor_deferral] Does the policy hand its main criteria to a vendor tool?
    A) none   B) InterQual   C) MCG   D) eviCore   E) other
-ANSWER (letter): E.OTHER
+ANSWER (letter): B
 WHERE (optional):
 
 #####################################################################
@@ -67,7 +67,7 @@ WHERE (optional):
 
 Q9. [V2.plan_type] Which plan type does the document say it applies to?
    A) commercial   B) medicare advantage   C) medicaid   D) not stated
-ANSWER (letter): c. medicaid
+ANSWER (letter): c.
 WHERE (optional): 
 
 Q10. [V2.procedure_codes] All CPT/HCPCS codes listed in the document's code tables

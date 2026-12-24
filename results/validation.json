@@ -6,7 +6,7 @@
  "labelers": [
   "labeler_1"
  ],
- "scored_at": "2026-12-23T22:52:51",
+ "scored_at": "2026-12-24T10:48:07",
  "agreement": {
   "rows_labeled_by_both": 0,
   "rows_agreed": 0,
@@ -45,10 +45,10 @@
   {
    "field": "procedure_codes",
    "rows": 1,
-   "tp": 13,
-   "fp": 17,
+   "tp": 30,
+   "fp": 0,
    "fn": 0,
-   "precision": 0.433,
+   "precision": 1.0,
    "recall": 1.0
   },
   {
@@ -56,9 +56,9 @@
    "rows": 1,
    "tp": 0,
    "fp": 0,
-   "fn": 1,
+   "fn": 0,
    "precision": null,
-   "recall": 0.0
+   "recall": null
   },
   {
    "field": "vendor_deferral",

@@ -532,8 +532,8 @@ rows = [
     ("Policy number", "1.0", "1.0"),
     ("Effective date", "1.0", "1.0"),
     ("Plan type", "1.0", "1.0"),
-    ("Procedure codes (as a set)", "0.433", "1.0"),
-    ("Prior authorization", "n/a", "0.0"),
+    ("Procedure codes (30 as a set)", "1.0", "1.0"),
+    ("Prior authorization (not stated)", "match", "match"),
     ("Vendor deferral", "n/a", "0.0"),
 ]
 tbl = s.shapes.add_table(len(rows), 3, Inches(0.6), Inches(1.5), Inches(6.6), Inches(4.2)).table
@@ -559,8 +559,8 @@ text(s, 7.85, 2.2, 4.6, 4.4, [
     ("Sample chosen before extraction; tune / holdout split fixed up front", {}),
     ("Guide, workbook and plain-text forms; two labelers work alone", {}),
     ("Codes scored as sets, fixed fields by exact match", {}),
-    ("Codes: we read every code table (30), the label lists 13: low precision", {}),
-    ("Misses on prior auth and vendor deferral are real and on our fix list", {"color": RED}),
+    ("Error analysis: first label missed 17 codes; labeler re-checked the page and fixed it", {}),
+    ("5 of 6 fields match. Vendor deferral is a real disagreement, kept as measured", {"color": RED}),
 ], size=14)
 
 # 13 Limitations --------------------------------------------------------

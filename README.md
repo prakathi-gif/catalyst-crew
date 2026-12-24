@@ -158,9 +158,13 @@ How trust is enforced:
   The 6th pair is Cigna 0152 current vs. future copy (table of contents only).
 - Extraction accuracy against hand labels (tune set V1, UHC bariatric, one
   labeler, results/validation.json): policy number, effective date and plan
-  type matched; procedure codes precision 0.433 / recall 1.0 (13 codes
-  labeled, 30 extracted); prior authorization and vendor deferral missed
-  (recall 0). Indicative only: 1 policy. Holdout not yet scored.
+  type matched; procedure codes precision 1.0 / recall 1.0 (30 of 30);
+  prior authorization matched (both "not stated"); vendor deferral missed
+  (labeler: InterQual, pipeline: none). 5 of 6 fields correct. The first
+  scoring gave codes precision 0.433, because the label left out 17 codes.
+  The labeler re-checked the page and corrected the label by hand; see
+  validation/V1_DISAGREEMENTS.md. Indicative only: 1 policy. Holdout not
+  yet scored.
 
 ## Limitations
 

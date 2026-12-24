@@ -72,10 +72,14 @@ purpose.
   tables); prior authorization and vendor deferral did not match (the
   pipeline said not stated). See `results/validation.json`.
 - Error analysis of those V1 misses, with page evidence:
-  [V1_DISAGREEMENTS.md](V1_DISAGREEMENTS.md). In all three cases the source
-  text supports the pipeline. Example: the 17 "extra" codes are printed in the
-  page 5 code table. No label was changed. The labeler re-checks and decides,
-  and the reported scores stay as measured until then.
+  [V1_DISAGREEMENTS.md](V1_DISAGREEMENTS.md). For all three, our reading of the
+  source text supported the pipeline. Example: the 17 "extra" codes are printed in the
+  page 5 code table. Claude changed no label.
+- Re-scored 2026-12-24, after the labeler re-checked V1 against the PDF and
+  edited the form by hand: 5 of 6 fields match. Procedure codes are now
+  precision 1.0 / recall 1.0 (30 of 30), and prior authorization matches
+  (both "not stated"). Vendor deferral is still a miss: the labeler says
+  InterQual, the pipeline says none. It is kept as measured.
 - Holdout: not yet scored. Note: the label forms that were built list V1
   and V2 (not V4). labeler_1's form has answers for V2 as well; they have
   not been scored, and should be checked by the labeler before the one-time

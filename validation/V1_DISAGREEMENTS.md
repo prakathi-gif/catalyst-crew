@@ -16,6 +16,8 @@ Also on V2 (holdout, unscored): policy number "2026T0362SS" is UHC's number,
 not Aetna's (Aetna CPB 0157), and plan type "c. medicaid" looks like a slip.
 Re-check both before the one-time `evaluate --holdout`.
 
-If the labeler agrees with the evidence, V1 procedure_codes precision rises
-from 0.433 to 1.0. Until the labels are edited, the measured number stays
-0.433 and is the one we report.
+Outcome (2026-12-24): the labeler re-checked the PDF and edited the form by
+hand. Procedure codes: the 17 codes were added, so precision went from 0.433
+to 1.0. Prior authorization: changed to C (not stated). Vendor deferral: the
+labeler chose B (InterQual). That one is still a disagreement with the
+pipeline, and it stays in the score as a miss.
