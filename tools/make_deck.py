@@ -73,7 +73,31 @@ def box(slide, x, y, w, h, fill, line=None, shape=MSO_SHAPE.ROUNDED_RECTANGLE):
     s.shadow.inherit = False
     if shape == MSO_SHAPE.ROUNDED_RECTANGLE:
         s.adjustments[0] = 0.08
+        if fill == LIGHT:  # light cards become white cards with a soft shadow on the tinted page
+            s.fill.fore_color.rgb = WHITE
+            soft_shadow(s)
     return s
+
+
+def soft_shadow(shape):
+    from pptx.oxml.ns import qn as _qn
+    from lxml import etree as _et
+    spPr = shape._element.spPr
+    eff = spPr.find(_qn("a:effectLst"))  # shadow.inherit=False already wrote an empty one
+    if eff is None:
+        eff = _et.SubElement(spPr, _qn("a:effectLst"))
+    sh = _et.SubElement(eff, _qn("a:outerShdw"), blurRad="114300", dist="28575", dir="5400000",
+                        algn="t", rotWithShape="0")
+    clr = _et.SubElement(sh, _qn("a:srgbClr"), val="0B2E4A")
+    _et.SubElement(clr, _qn("a:alpha"), val="16000")
+
+
+PAGE = RGBColor(0xF3, 0xF6, 0xF9)
+KICKERS = [("Policies differ", "THE PROBLEM"), ("re-runnable pipeline", "ARCHITECTURE"), ("Scope", "SCOPE"),
+           ("Trust is enforced", "TRACEABILITY AND TRUST"), ("extracted fact", "HALLUCINATION HANDLING"),
+           ("ranked leads", "VARIATION ENGINE"), ("Clinical leads", "INSIGHTS"), ("Payment leads", "INSIGHTS"),
+           ("Version diff", "VERSIONING"), ("checks caught", "LESSONS"), ("Validation", "EXTRACTION ACCURACY"),
+           ("Limitations", "WHAT IS NEXT")]
 
 
 def circle_num(slide, x, y, n, fill=TEAL, d=0.55, size=18):
@@ -96,13 +120,29 @@ def circle_num(slide, x, y, n, fill=TEAL, d=0.55, size=18):
 
 def content_slide(title, notes=""):
     s = prs.slides.add_slide(BLANK)
-    bg(s, WHITE)
-    text(s, 0.6, 0.35, W - 1.2, 0.9, title, size=34, color=INK, font=HEAD, bold=True,
+    bg(s, PAGE)
+    kicker = next((k for key, k in KICKERS if key in title), "")
+    text(s, 0.6, 0.28, 8, 0.32, kicker, size=12, color=AMBER, bold=True)
+    text(s, 0.6, 0.52, W - 1.2, 0.8, title, size=32, color=INK, font=HEAD, bold=True,
          anchor=MSO_ANCHOR.MIDDLE)
     n = len(prs.slides)
-    text(s, 0.6, 7.0, 8, 0.35, "Policy benchmarking across top payers  |  findings are leads for review",
+    text(s, 0.6, 7.02, 8, 0.32, "PolicyBench  |  findings are leads for review, not accusations",
          size=10, color=GREY)
-    text(s, W - 1.6, 7.0, 1.0, 0.35, str(n), size=10, color=GREY, align=PP_ALIGN.RIGHT)
+    c = s.shapes.add_shape(MSO_SHAPE.OVAL, Inches(W - 1.0), Inches(6.98), Inches(0.38), Inches(0.38))
+    c.fill.solid()
+    c.fill.fore_color.rgb = INK
+    c.line.fill.background()
+    tf = c.text_frame
+    tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
+    tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    p = tf.paragraphs[0]
+    p.alignment = PP_ALIGN.CENTER
+    r = p.add_run()
+    r.text = str(n)
+    r.font.size = Pt(10)
+    r.font.bold = True
+    r.font.name = BODY
+    r.font.color.rgb = WHITE
     if notes:
         s.notes_slide.notes_text_frame.text = notes
     return s
@@ -225,11 +265,13 @@ cards = [
                              "rule or a new audit check."),
 ]
 for i, (h, b) in enumerate(cards):
-    card(s, 0.6 + i * 4.1, 1.6, 3.8, 3.3, h, b, num=i + 1, body_size=16)
-text(s, 0.6, 5.3, 12, 1.2,
-     [("Our goal: turn public policies into structured records, compare them, and rank differences "
-       "by payment-integrity value, with every finding traceable to its source text.",
-       {"size": 18, "color": INK, "italic": True})])
+    card(s, 0.6 + i * 4.1, 1.6, 3.8, 2.9, h, b, num=i + 1, body_size=17)
+box(s, 0.6, 4.85, 12.1, 1.75, INK)
+text(s, 0.95, 5.0, 2.2, 0.4, "OUR GOAL", size=12, color=AMBER, bold=True)
+text(s, 0.95, 5.4, 11.4, 1.1,
+     "Turn public policies into structured records, compare them, and rank differences by "
+     "payment-integrity value, with every finding traceable to its source text.",
+     size=20, color=WHITE, font=HEAD, bold=True)
 
 # 3 Pipeline ------------------------------------------------------------
 s = content_slide("A re-runnable pipeline, started by one command",
@@ -258,7 +300,7 @@ node(s, 11.1, 2.9, 1.7, 1.5, "Citation checker", sub="quotes, codes, confidence"
 arrow(s, 11.95, 4.4, 11.95, 5.4)
 node(s, 11.1, 5.4, 1.7, 1.0, "Compare + score", sub="conflicts vs gaps", fill=INK, color=WHITE, size=14)
 arrow(s, 11.1, 5.9, 10.6, 5.9)
-node(s, 8.4, 5.4, 2.2, 1.0, "Dashboard", sub="6 tabs incl. review queue", fill=INK, color=WHITE, size=14)
+node(s, 8.4, 5.4, 2.2, 1.0, "Dashboard", sub="7 tabs incl. review queue", fill=INK, color=WHITE, size=14)
 text(s, 0.6, 5.45, 7.4, 1.2, [
     ("One command: python -m policybench run. Re-runs process only new or changed files; "
      "every version is kept in SQLite.", {"size": 14, "color": DARK}),
